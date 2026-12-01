@@ -18,7 +18,8 @@ PauseState::PauseState(Game* game, PlayState* playState)
 	resumeButton->connect([game]() { game->popState(); });
 	saveButton->connect([this]() { playstate->saveGame(); });
 	//cargarButton->connect([this]() { playstate->loadMap(); });
-	mainMenuButton->connect([game]() { game->replaceState(new MainMenuState(game)); });
+	mainMenuButton->connect([game]() { game->popState(); 
+	game->replaceState(new MainMenuState(game)); });
 	
 
 

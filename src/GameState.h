@@ -17,7 +17,7 @@ protected:
 
 public:
 	GameState(Game* game) : game(game) {}
-	~GameState();
+	virtual ~GameState();
 
 	virtual void render() const;
 	virtual void update(float delta);
@@ -25,7 +25,7 @@ public:
 
 	void addGameObject(GameObject* obj) { gameObjects.push_back(obj); }
 	void addEventHandler(EventHandler* handler) { eventHandlers.push_back(handler); }
-
+	void clearEventHandlers() { eventHandlers.clear(); }
 	Game* getGame() const { return game; }
 
 };

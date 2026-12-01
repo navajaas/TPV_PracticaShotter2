@@ -11,6 +11,7 @@ protected:
 	GameState* game;
 public:
 	GameObject(GameState* g);
+	virtual ~GameObject() = default;
 
 	virtual void render() const = 0;
 	virtual bool update(float delta) = 0;

@@ -34,7 +34,7 @@ void Bow::handleEvents(const SDL_Event& event) {
 		case SDLK_SPACE:
 		case SDLK_RIGHT:
 			if (timeSinceLastShot <= 0.0f) {
-				if (!arrowArmad) {
+				if (!arrowArmad&& game->hasArrows()) {
 					arrowArmad = true; // Preparar la flecha para disparar
 				}
 				else {

@@ -75,7 +75,7 @@ public:
 	SDL_Window* getWindow() const;
 	SDL_Renderer* getRenderer();
 
-
+	void quit() { exit = true; }
 };
 
 inline Texture*

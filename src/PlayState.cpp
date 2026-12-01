@@ -8,6 +8,7 @@
 #include "game.h"
 #include "GameError.h"
 #include "PauseState.h"
+#include "EndState.h"
 #include <fstream>
 #include <sstream>
 
@@ -27,11 +28,13 @@ PlayState::~PlayState()
 	for (SceneObject* o : sceneObjects) {
 		delete o;
 	}
-	GameState::~GameState();
+	sceneObjects.clear();
+	//GameState::~GameState();
 }
 
 void PlayState::update(float delta)
 {
+	if (gameWon || gameLost) return;
 	GameState::update(delta);
 
 	if (checkLevelProgress()) {
@@ -59,7 +62,20 @@ void PlayState::update(float delta)
 			++it;
 		}
 	}
-	
+	if (checkLevelProgress())
+	{
+		changeLevel();
+	}
+	else if (_arrows <= 0 && !hasActiveArrows())
+	{
+		gameLost = true;
+	}
+	if (gameWon) {
+		game->replaceState(new EndState(game,true,currentLevel,score));
+	}
+	if (gameLost) {
+		game->replaceState(new EndState(game, false,currentLevel,score));
+	}
 	game->processCallbacks();
 }
 
@@ -88,10 +104,21 @@ void PlayState::onButterflyKilled() {
 }
 
 void PlayState::updateArrows() {
-	_arrows--;
-	if (_arrows < 0) gameLost = true;
+	if (_arrows > 0) {
+		_arrows--;
+	}
+
 }
 
+bool PlayState::hasActiveArrows() const
+{
+	for (const SceneObject* obj : sceneObjects) {
+		if (obj->getType() == "ARROW") {
+			return true;
+		}
+	}
+	return false;
+}
 
 void PlayState::changeLevel() {
 	// El siguiente nivel debe tener un número consecutivo.
@@ -114,6 +141,8 @@ void PlayState::changeLevel() {
 
 	currentLevel = nextLevel;
 	score = 0;
+
+	clearEventHandlers();
 
 	for (SceneObject* o : sceneObjects) {
 		delete o;
@@ -141,7 +170,7 @@ bool PlayState::checkLevelProgress()
 
 void PlayState::addScore(int points, int numBallons)
 {
-	if (gameWon || gameLost || exit)
+	if (gameWon || gameLost)
 		return;
 	if (numBallons <= 1) {
 		score += points;
@@ -482,3 +511,4 @@ void PlayState::handleEvent(const SDL_Event& event)
 		}
 	}
 }
+

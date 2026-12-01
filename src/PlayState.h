@@ -47,12 +47,13 @@ private:
 	void spawnBalloon();
 	void spawnButterflyes(int cantidad);
 
+	bool hasActiveArrows() const;
 	
 	void loadGame();
 
 public:
 	PlayState(Game*);
-	~PlayState();
+	~PlayState() override;
 
 	void update(float delta) override;
 	void render() const override;
@@ -67,6 +68,7 @@ public:
 	void onButterflyKilled();
 
 	void saveGame() const;
+	bool hasArrows() const { return _arrows > 0; }
 };
 
 #endif // PLAYSTATE_H

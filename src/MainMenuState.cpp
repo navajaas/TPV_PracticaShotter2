@@ -8,7 +8,7 @@
 MainMenuState::MainMenuState(Game* game)
 	: GameState(game)
 {
-	std::cout << "Menú de inicio" << std::endl;
+	std::cout << "Menu de inicio" << std::endl;
 	
 	Button* newGameButton = new Button(this, game->getTexture(Game::NUEVA_PARTIDA), Point2D<float>(250, 200));
 	Button* loadGameButton = new Button(this, game->getTexture(Game::CARGAR_PARTIDA), Point2D<float>(250, 300));
