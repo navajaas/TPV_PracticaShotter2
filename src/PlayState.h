@@ -6,6 +6,7 @@
 #include <random>
 #include <functional>
 #include "rectangle.h"
+#include <list>
 
 class Bow;
 class Balloon;
@@ -21,7 +22,7 @@ private:
 	float spawnInterval = 1.5; // Intervalo de tiempo entre spawns de
 	int _arrows;
 
-	std::vector<SceneObject*> sceneObjects;
+	std::list<SceneObject*> sceneObjects;
 
 	std::mt19937_64 randomGenerator{ std::random_device{}() };
 

@@ -29,5 +29,6 @@ Texture* Font::generateTexture(SDL_Renderer* renderer, const std::string& text, 
 	SDL_DestroySurface(surface);
 	if (texture == nullptr)
 		throw SDLError();
+
 	return new Texture(renderer, texture, 1, 1);
 }

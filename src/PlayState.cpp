@@ -82,7 +82,6 @@ void PlayState::update(float delta)
 void PlayState::render() const
 {
 
-
 	SDL_SetRenderDrawColor(game->getRenderer(), r, g, b, 255);
 	
 	GameState::render();
@@ -310,7 +309,10 @@ void PlayState::loadGame()
 	}
 
 	sceneObjects.clear();
-	sceneObjects = std::move(loadedObjects);
+	
+	for(auto it = loadedObjects.begin(); it != loadedObjects.end(); ++it) {
+		sceneObjects.push_back(*it);
+	}
 
 	currentLevel = savedLevel;
 	score = savedScore;

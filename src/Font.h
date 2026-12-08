@@ -7,6 +7,7 @@
 
 class Font {
 	TTF_Font* font = nullptr;
+	Texture* genTex = nullptr;
 public:
 	Font() = default;
 	Font(const std::string& filename, int size);

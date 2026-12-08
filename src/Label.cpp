@@ -9,6 +9,13 @@ Label::Label(GameState* state, Font* f, Point2D<float> pos, std::string t)
 		text, { 255, 255, 255, 255 });
 }
 
+Label::~Label()
+{
+	delete texture;
+}
+
+
+
 void Label::render() const {
 
 	if (font) {

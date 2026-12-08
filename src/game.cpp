@@ -107,6 +107,8 @@ Game::~Game()
 		delete t;
 	}
 
+	delete font;
+
 	SDL_DestroyRenderer(renderer);
 	SDL_DestroyWindow(window);
 	TTF_Quit();
