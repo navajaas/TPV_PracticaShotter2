@@ -23,6 +23,7 @@
     <ClInclude Include="EndState.h" />
     <ClInclude Include="EventHandler.h" />
     <ClInclude Include="fileDialog.h" />
+    <ClInclude Include="Font.h" />
     <ClInclude Include="game.h" />
     <ClInclude Include="GameError.h" />
     <ClInclude Include="GameObject.h" />
@@ -47,6 +48,7 @@
     <ClCompile Include="EndState.cpp" />
     <ClCompile Include="EventHandler.cpp" />
     <ClCompile Include="fileDialog.cpp" />
+    <ClCompile Include="Font.cpp" />
     <ClCompile Include="game.cpp" />
     <ClCompile Include="GameError.cpp" />
     <ClCompile Include="GameObject.cpp" />
@@ -107,6 +109,15 @@
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\libs\SDL3_ttf\include;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\libs\SDL3_ttf\include;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Sanitize|x64'">
+    <IncludePath>C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\libs\SDL3_ttf\include;$(IncludePath)</IncludePath>
+  </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>

@@ -3,8 +3,8 @@
 #include "GameState.h"
 #include <SDL3/SDL.h>
 
-Button::Button(GameState* state, Texture* tex, Point2D<float> pos) :
-	Label(state, tex, pos)
+Button::Button(GameState* state, Font* font, Point2D<float> pos, std::string t) :
+	Label(state, font, pos, t)
 {
 	state->addEventHandler(this);
 }

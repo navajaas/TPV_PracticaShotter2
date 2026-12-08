@@ -12,11 +12,12 @@ class GameState
 {
 protected:
 	Game* game;
+	SDL_Renderer* renderer = nullptr;
 	std::list<GameObject*> gameObjects;
 	std::list<EventHandler*> eventHandlers;
 
 public:
-	GameState(Game* game) : game(game) {}
+	GameState(Game* game) : game(game), renderer(game->getRenderer()) {}
 	virtual ~GameState();
 
 	virtual void render() const;

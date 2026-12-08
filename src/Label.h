@@ -3,6 +3,8 @@
 
 #include "vector2D.h"
 #include "GameObject.h"
+#include <string>
+#include "Font.h"
 
 class Texture;
 class GameState;
@@ -10,10 +12,13 @@ class GameState;
 class Label : public GameObject
 {
 protected:
-	Texture* texture;
+	std::string text;
 	Point2D<float> position;
+	Font* font;
+	Texture* texture = nullptr;
+
 public:
-	Label(GameState* state, Texture* tex, Point2D<float> pos);
+	Label(GameState* state, Font* f, Point2D<float> pos, std::string t);
 	virtual void render() const;
 };
 

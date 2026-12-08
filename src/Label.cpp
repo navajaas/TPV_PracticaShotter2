@@ -1,13 +1,18 @@
 #include "Label.h"
 #include "Texture.h"
+#include "game.h"
 
-Label::Label(GameState* state, Texture* tex, Point2D<float> pos)
-	: GameObject(state), texture(tex),position(pos)
+Label::Label(GameState* state, Font* f, Point2D<float> pos, std::string t)
+	: GameObject(state), font(f), position(pos), text (t)
 {
+	texture = font->generateTexture(game->getGame()->getRenderer(),
+		text, { 255, 255, 255, 255 });
 }
 
 void Label::render() const {
-	if (texture) {
+
+	if (font) {
 		texture->render();
 	}
+
 }

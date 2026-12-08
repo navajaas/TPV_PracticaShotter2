@@ -1,10 +1,140 @@
-﻿  PlayState.cpp
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(143,29): warning C4551: la llamada a la función no tiene lista de argumentos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(319,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(322,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(327,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(328,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(455,11): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(458,16): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(139,1): warning C4715: 'PlayState::checkLevelProgress': no todas las rutas de acceso de control devuelven un valor
-  ProyectoSDL.vcxproj -> C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\bin\ProyectoSDLDebug.exe
+﻿  Arrow.cpp
+  Balloon.cpp
+  Bow.cpp
+  Butterfly.cpp
+  Button.cpp
+  EndState.cpp
+  fileDialog.cpp
+  game.cpp
+  GameState.cpp
+  gameStateMachine.cpp
+  Label.cpp
+  main.cpp
+  MainMenuState.cpp
+  PauseState.cpp
+  PlayState.cpp
+  SceneObject.cpp
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "EndState.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "PauseState.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "GameState.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "MainMenuState.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "PlayState.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "gameStateMachine.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "SceneObject.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "Button.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(17,74): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(17,74): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(17,101): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(17,101): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(33,73): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(33,73): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(33,100): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(33,100): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\EndState.cpp(16,37): error C2661: 'Button::Button': ninguna función sobrecargada acepta 3 argumentos
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\EndState.cpp(16,37):
+      al hacer coincidir la lista de argumentos '(EndState *, Texture *, Vector2D<float>)'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "Balloon.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\EndState.cpp(19,33): error C2661: 'Button::Button': ninguna función sobrecargada acepta 3 argumentos
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\EndState.cpp(19,33):
+      al hacer coincidir la lista de argumentos '(EndState *, Texture *, Vector2D<float>)'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "Bow.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "Arrow.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "Label.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "fileDialog.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "game.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\fileDialog.cpp(33,37): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\fileDialog.cpp(47,37): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "main.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(20,47): error C2027: uso del tipo 'Game' sin definir
+  (compilando archivo de origen "Butterfly.cpp")
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\GameState.h(8,7):
+      vea la declaración de 'Game'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PauseState.cpp(13,35): error C2661: 'Button::Button': ninguna función sobrecargada acepta 3 argumentos
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PauseState.cpp(13,35):
+      al hacer coincidir la lista de argumentos '(PauseState *, Texture *, Vector2D<float>)'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PauseState.cpp(14,33): error C2661: 'Button::Button': ninguna función sobrecargada acepta 3 argumentos
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PauseState.cpp(14,33):
+      al hacer coincidir la lista de argumentos '(PauseState *, Texture *, Vector2D<float>)'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PauseState.cpp(15,35): error C2661: 'Button::Button': ninguna función sobrecargada acepta 3 argumentos
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PauseState.cpp(15,35):
+      al hacer coincidir la lista de argumentos '(PauseState *, Texture *, Vector2D<float>)'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PauseState.cpp(16,37): error C2661: 'Button::Button': ninguna función sobrecargada acepta 3 argumentos
+      C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PauseState.cpp(16,37):
+      al hacer coincidir la lista de argumentos '(PauseState *, Texture *, Vector2D<float>)'
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\InfoBar.h(19,19): warning C4244: 'inicializando': conversión de 'Rectangle::scalar_t' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "game.cpp")
+  
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(350,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(353,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(358,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(359,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(486,11): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(489,16): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\game.cpp(131,24): warning C4244: 'argumento': conversión de 'Uint64' a 'Uint32'; posible pérdida de datos

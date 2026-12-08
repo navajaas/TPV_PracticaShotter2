@@ -10,6 +10,8 @@
 #include <functional>
 #include "gameStateMachine.h"
 #include "Button.h"
+#include <SDL3_ttf/SDL_ttf.h>
+#include "Font.h"
 
 // Declaraciones anticipadas
 class Texture;
@@ -56,6 +58,8 @@ private:
 	bool exit;
 	std::vector<callback> _callbacks;
 
+	Font* font = nullptr;
+
 
 public:
 	Game();
@@ -74,6 +78,7 @@ public:
 
 	SDL_Window* getWindow() const;
 	SDL_Renderer* getRenderer();
+	Font* getFont() const;
 
 	void quit() { exit = true; }
 };
@@ -96,6 +101,11 @@ Game::getWindow() const
 	return window;
 }
 
+inline Font*
+Game::getFont() const
+{
+	return font;
+}
 
 
 #endif // GAME_H

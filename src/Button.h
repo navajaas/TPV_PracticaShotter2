@@ -16,7 +16,7 @@ private:
 	Callback callback;
 
 public:
-	Button(GameState* state, Texture* tex, Point2D<float> position);
+	Button(GameState* state, Font* font, Point2D<float> position, std::string t);
 	bool update(float delta) override { return true; }
 	void render() const override;
 	void handleEvents(const SDL_Event& event) override;

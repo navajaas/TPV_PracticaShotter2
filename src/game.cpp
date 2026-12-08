@@ -24,6 +24,7 @@ using namespace std;
 // Constantes
 constexpr const char* const WINDOW_TITLE = "Bow & Arrow 1.0";
 constexpr const char* IMAGE_ROOT = "../assets/images/";
+constexpr const char* FONT_ROOT = "../assets/fonts";
 
 
 // Estructura para especificar las texturas que hay que
@@ -69,11 +70,14 @@ Game::Game()
 	try {
 		textures.fill(nullptr);
 		string imgRoot = IMAGE_ROOT;
+		string fntRoot = FONT_ROOT;
 
 		for (size_t i = 0; i < textures.size(); i++) {
 			auto [name, nrows, ncols] = textureList[i];
 			textures[i] = new Texture(renderer, (imgRoot + name).c_str(), nrows, ncols);
 		}
+
+		font = new Font(fntRoot + "Macondo-Regular.ttf", 24);
 	}
 	catch (...) {
 

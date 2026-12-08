@@ -10,9 +10,9 @@ MainMenuState::MainMenuState(Game* game)
 {
 	std::cout << "Menu de inicio" << std::endl;
 	
-	Button* newGameButton = new Button(this, game->getTexture(Game::NUEVA_PARTIDA), Point2D<float>(250, 200));
-	Button* loadGameButton = new Button(this, game->getTexture(Game::CARGAR_PARTIDA), Point2D<float>(250, 300));
-	Button* exitButton = new Button(this, game->getTexture(Game::SALIR), Point2D<float>(300, 400));
+	Button* newGameButton = new Button(this, game->getFont(), Point2D<float>(250, 200), "Nueva partida");
+	Button* loadGameButton = new Button(this, game->getFont(), Point2D<float>(250, 300), "Cargar partida");
+	Button* exitButton = new Button(this, game->getFont(), Point2D<float>(300, 400), "Salir");
 
 	newGameButton->connect([game]() { game->replaceState(new PlayState(game));});
 	/*loadGameButton->connect([game]() { game->pushState(new PlayState(game));});
