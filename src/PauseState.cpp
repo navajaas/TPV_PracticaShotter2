@@ -10,10 +10,10 @@ PauseState::PauseState(Game* game, PlayState* playState)
 	: GameState(game), playstate(playState)
 {
 	std:: cout << "Pausa" << std::endl;
-	Button* resumeButton = new Button(this, game->getTexture(Game::REANUDAR), Point2D<float>(250, 200));
-	Button* saveButton = new Button(this, game->getTexture(Game::GUARDAR_PARTIDA), Point2D<float>(250, 280));
-	Button* cargarButton = new Button(this, game->getTexture(Game::CARGAR_PARTIDA), Point2D<float>(250, 360));
-	Button* mainMenuButton = new Button(this, game->getTexture(Game::VOLVER_AL_MENU), Point2D<float>(250, 440));
+	Button* resumeButton = new Button(this, game->getFont(), Point2D<float>(250, 200), "Continuar");
+	Button* saveButton = new Button(this, game->getFont(), Point2D<float>(250, 280), "Guardar partida");
+	Button* cargarButton = new Button(this, game->getFont(), Point2D<float>(250, 360), "Cargar partida");
+	Button* mainMenuButton = new Button(this, game->getFont(), Point2D<float>(250, 440), "Salir al menú");
 
 	resumeButton->connect([game]() { game->popState(); });
 	saveButton->connect([this]() { playstate->saveGame(); });

@@ -13,10 +13,10 @@ EndState::EndState(Game* game, bool won, int level, int points)
 	std::cout<< "Nivel alcanzado: " << level << std::endl;
 	std::cout<< "Puntuacion obtenida: " << score << std::endl;
 
-	Button* mainMenuButton = new Button(this, game->getTexture(Game::VOLVER_AL_MENU), Point2D<float>(250, 300));
+	Button* mainMenuButton = new Button(this, game->getFont(), Point2D<float>(250, 300), "Salir al menú");
 	mainMenuButton->connect([game]() {game->replaceState(new MainMenuState(game)); });
 
-	Button* exitButton = new Button(this, game->getTexture(Game::SALIR), Point2D<float>(250, 400));
+	Button* exitButton = new Button(this, game->getFont(), Point2D<float>(250, 400), "Salir");
 	exitButton->connect([game]() { game->quit(); });
 	addGameObject(mainMenuButton);
 	addGameObject(exitButton);

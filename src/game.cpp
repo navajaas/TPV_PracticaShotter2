@@ -24,7 +24,7 @@ using namespace std;
 // Constantes
 constexpr const char* const WINDOW_TITLE = "Bow & Arrow 1.0";
 constexpr const char* IMAGE_ROOT = "../assets/images/";
-constexpr const char* FONT_ROOT = "../assets/fonts";
+constexpr const char* FONT_ROOT = "../assets/fonts/";
 
 
 // Estructura para especificar las texturas que hay que
@@ -66,6 +66,11 @@ Game::Game()
 	                                 0, &window, &renderer))
 		throw SDLError();
 
+	if (!TTF_Init()) {
+		SDL_Log("Error SDL_ttf: %s", SDL_GetError());
+		SDL_Quit();
+	}
+
 	// Carga las texturas al inicio
 	try {
 		textures.fill(nullptr);
@@ -104,6 +109,7 @@ Game::~Game()
 
 	SDL_DestroyRenderer(renderer);
 	SDL_DestroyWindow(window);
+	TTF_Quit();
 	SDL_Quit();
 }
 
