@@ -46,6 +46,7 @@ public:
 		VOLVER_AL_MENU,
 		NIVEL,
 		PUNTUACION,
+		REWARD,
 		SALIR,
 		NUM_TEXTURES
 	};

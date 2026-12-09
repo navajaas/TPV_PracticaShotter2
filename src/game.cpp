@@ -50,6 +50,7 @@ constexpr array<TextureSpec, Game::NUM_TEXTURES> textureList{
 	{"texts/volverAlMenu.png"},
 	{"texts/nivel.png"},
 	{"texts/puntuacion.png"},
+	{"rewards.png", 10, 8},
 	{"texts/salir.png"}
 };
 

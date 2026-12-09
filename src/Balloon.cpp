@@ -3,10 +3,11 @@
 #include <iostream>
 #include "GameError.h"
 #include "PlayState.h"
+#include "Reward.h"
 
 constexpr float FRAME_DURATION = 0.08f;
 constexpr int EXPLOSION_FRAMES = 6;
-
+constexpr int REWARD_PROBABILITY = 100;
 
 Balloon::Balloon(PlayState* game, Rectangle rect, Texture* tex, Vector2D<float> speed, int color)
 	: MobileObject(game,rect,tex,speed), color(color)
@@ -53,6 +54,12 @@ bool Balloon::hit(const Rectangle& other)
         explosionFrame = 0;
         animationTimer = 0.0f;
 		game->addScore(points);
+        if(rand()%100 < REWARD_PROBABILITY)
+        {
+ 			Reward::Type rewardType = (rand() % 2 == 0) ? Reward::LEVEL_UP : Reward::EXTRA_ARROWS;
+			Reward* reward = new Reward(game, rect, game->getGame()->getTexture(Game::REWARD), rewardType);
+			game->addObject(reward);
+        }
         return true;
     }
 

@@ -52,6 +52,9 @@ private:
 	
 	void loadGame();
 
+	void levelUp();
+	void addExtraArrows(int count);
+
 public:
 	PlayState(Game*);
 	~PlayState() override;
