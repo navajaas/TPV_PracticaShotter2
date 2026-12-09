@@ -1,9 +1,10 @@
 #include "Reward.h"
 #include "game.h"
+#include "PlayState.h"
 constexpr float FRAME_DURATION = 0.12f;
 constexpr int REWARD_ANIMATION_ROWS = 10;
 constexpr int REWARD_ANIMATION_COLUMNS = 8;
-constexpr int FALL_SPEED = 200.0f;
+constexpr int FALL_SPEED = 50.0f;
 
 constexpr int REWARD_WIDTH = 64;
 constexpr float REWARD_HEIGHT = 44.0f;
@@ -13,6 +14,7 @@ constexpr float REWARD_HEIGHT = 44.0f;
 Reward::Reward(PlayState* game, Rectangle rect, Texture* tex, Type type)
 	: SceneObject(game, rect, tex), type(type)
 {
+	rectGlobo = rect;
 }
 
 void Reward::render() const
@@ -33,6 +35,10 @@ void Reward::render() const
 }
 
 bool Reward::update(float delta) {
+	if (justSpawned && rect.getTopLeftCorner().getY() > rectGlobo.getTopLeftCorner().getY()+ REWARD_HEIGHT) {
+		justSpawned = false;
+		return true;
+	}
 	if (hitByArrow) return false;
 
 	//actualizacion animacion
@@ -56,21 +62,23 @@ bool Reward::update(float delta) {
 		return false;
 	}
 
-	rect.move(Vector2D<>(Vector2D<float>(0, 200) * delta));
+	rect.move(Vector2D<>(Vector2D<float>(0, FALL_SPEED) * delta));
 	return true;
 }
 
 bool Reward::hit(const Rectangle& other)
 {
-	if (rect.hasIntersection(other)&& !hitByArrow) {
+	if (justSpawned || hitByArrow) return false;
+	if (rect.hasIntersection(other)) {
+		hitByArrow = true;
 		if (type == LEVEL_UP)
 		{
-			//game->levelUp();
+			game->requestLevelUp();
 			std::cout << "LEVEL UP!" << std::endl;
 		}
 		else if (type == EXTRA_ARROWS)
 		{
-			//game->addArrows(5);
+			game->addExtraArrows(5);
 			std::cout << "EXTRA ARROWS!" << std::endl;
 		}
 		return true;

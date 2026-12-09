@@ -40,6 +40,10 @@ void PlayState::update(float delta)
 	if (checkLevelProgress()) {
 		changeLevel();
 	}
+	if (pendingLevelUp) {
+		pendingLevelUp = false;
+		changeLevel();
+	}
 	spawnTimer += delta;
 
 	if (spawnTimer >= spawnInterval)

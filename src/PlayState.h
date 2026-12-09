@@ -51,9 +51,8 @@ private:
 	bool hasActiveArrows() const;
 	
 	void loadGame();
+	bool pendingLevelUp = false;
 
-	void levelUp();
-	void addExtraArrows(int count);
 
 public:
 	PlayState(Game*);
@@ -73,6 +72,11 @@ public:
 
 	void saveGame() const;
 	bool hasArrows() const { return _arrows > 0; }
+
+	void addExtraArrows(int count) {
+		_arrows += count;
+	}
+	void requestLevelUp() { pendingLevelUp = true; }
 };
 
 #endif // PLAYSTATE_H

@@ -1,6 +1,7 @@
 #pragma once
 #include "SceneObject.h"
 #include "texture.h"
+#include "GameState.h"
 class PlayState;
 class Reward: public SceneObject
 {
@@ -24,6 +25,8 @@ private:
 	float animationTimer = 0.0f;
 	int frameDirection = 1;
 	bool hitByArrow = false;
+	bool justSpawned = true;
+	Rectangle rectGlobo;
 
 };
 
