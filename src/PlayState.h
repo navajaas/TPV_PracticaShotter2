@@ -80,9 +80,7 @@ public:
 	void saveGame() const;
 
 	bool hasArrows() const { return _arrows > 0; }
-	void addExtraArrows(int count) {
-		_arrows += count;
-	}
+	void addExtraArrows(int count);
 
 	void requestLevelUp() { pendingLevelUp = true; }
 };

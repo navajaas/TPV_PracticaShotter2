@@ -89,7 +89,10 @@ void PlayState::updateArrows() {
 	}
 
 }
-
+void PlayState::addExtraArrows(int count) {
+	_arrows += count;
+	infoBar->updateArrows(_arrows);
+}
 bool PlayState::hasActiveArrows() const
 {
 	for (const SceneObject* obj : sceneObjects) {
