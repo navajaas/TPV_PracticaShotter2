@@ -64,11 +64,11 @@ void PlayState::update(float delta)
 	}
 
 	if (gameWon) {
-		game->replaceState(new EndState(game, true, currentLevel, score));
+		game->replaceState(new EndState(game, true, currentLevel, game->getScore()));
 	}
 
 	if (gameLost) {
-		game->replaceState(new EndState(game, false, currentLevel, score));
+		game->replaceState(new EndState(game, false, currentLevel, game->getScore()));
 	}
 }
 
@@ -139,20 +139,20 @@ bool PlayState::checkLevelProgress() const
 	return score >= targetScore;
 }
 
-void PlayState::addScore(int points, int numBallons)
+void PlayState::addScore(int points, int numBalloons)
 {
 	if (gameWon || gameLost)
 		return;
 
-	if (numBallons <= 1) {
+	if (numBalloons <= 1) {
 		score += points;
+		game->addScore(points);
 	}
 	else {
-		score += points * numBallons;
+		score += points * numBalloons;
+		game->addScore(points * numBalloons);
 	}
 	pointsLabel->changeText("Points: " + std::to_string(score) + " / " + std::to_string(targetScore));
-	//std::cout << "Puntuacion: " << score << " / " << targetScore << '\n';
-
 }
 
 void PlayState::addObject(SceneObject* obj)
@@ -193,12 +193,14 @@ void PlayState::loadGame(const std::string& filename)
 	int savedLevel;
 	int savedScore;
 	bool savedGameWon;
+	int savedArrows;
+	int newR, newG, newB;
 	size_t numObjects;
 
 	lineNumber++;
 
-	if (!(file >> savedLevel >> savedScore
-		>> savedGameWon >> numObjects))
+	if (!(file >> savedLevel >> newR >> newG >> newB >> savedScore
+		>> savedGameWon >> savedArrows >>numObjects))
 	{
 		throw FileFormatError(filename, lineNumber,
 			"Datos generales incorrectos");
@@ -231,8 +233,8 @@ void PlayState::loadGame(const std::string& filename)
 					Rectangle(),
 					game->getTexture(Game::BOW)
 				);
-				addObject(bow);
-				addEventHandler(bow);
+
+				obj = bow;
 			}
 			else if (type == "BALLOON")
 			{
@@ -252,6 +254,7 @@ void PlayState::loadGame(const std::string& filename)
 					game->getTexture(Game::MARIPOSA),
 					Vector2D<float>()
 				);
+				aliveButterflies++;
 			}
 			else if (type == "ARROW")
 			{
@@ -282,7 +285,9 @@ void PlayState::loadGame(const std::string& filename)
 	catch (...)
 	{
 		for (SceneObject* obj : loadedObjects)
-			delete obj;
+		{
+			addObject(obj);
+		}
 
 		throw;
 	}
@@ -303,12 +308,23 @@ void PlayState::loadGame(const std::string& filename)
 	sceneObjects.clear();
 
 	for (auto it = loadedObjects.begin(); it != loadedObjects.end(); ++it) {
-		sceneObjects.push_back(*it);
+		addObject(*it);
 	}
 
 	currentLevel = savedLevel;
 	score = savedScore;
+	game->setScore(savedScore);
 	gameWon = savedGameWon;
+	_arrows = savedArrows;
+
+	r = newR;
+	g = newG;
+	b = newB;
+
+	infoBar = new InfoBar(this, Rectangle({ 25,25 }, 50, 20), _arrows, game->getTexture(Game::ARROW));
+	pointsLabel = new Label(this, game->getFont(), LEVEL_OFFSET, "Points: " + std::to_string(score) + " / " + std::to_string(targetScore));
+	addGameObject(infoBar);
+	addGameObject(pointsLabel);
 }
 
 
@@ -327,8 +343,10 @@ void PlayState::saveGame(const std::string& filename) const
 	file << "GAME 1\n";
 
 	file << currentLevel << ' '
+		<< r << ' ' << g << ' ' << b << ' '
 		<< score << ' '
 		<< gameWon << ' '
+		<< _arrows << ' '
 		<< sceneObjects.size() << '\n';
 
 	for (SceneObject* obj : sceneObjects)

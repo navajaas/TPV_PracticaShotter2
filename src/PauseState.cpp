@@ -26,7 +26,9 @@ PauseState::PauseState(Game* game, PlayState* playState)
 			});
 	});
 	mainMenuButton->connect([game]() { game->popState(); 
-	game->replaceState(new MainMenuState(game)); });
+		game->replaceState(new MainMenuState(game)); 
+		
+	});
 
 	cargarButton->connect([game, fileDialog]() {
 		fileDialog->openFile([game](std::string filename) {

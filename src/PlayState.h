@@ -35,12 +35,12 @@ private:
 
 	// Sistema de niveles y puntuación
 	int currentLevel = 1;
-	int score = 0;
 	int targetScore = 10;  // Puntuación necesaria para pasar de nivel
 	int balloonPoints = 1;
 	float balloonSpeed = 100.0f; 
 
 	bool gameWon = false;
+	int score = 0;
 	bool gameLost = false;
 	bool checkLevelProgress() const;
 	void changeLevel();
