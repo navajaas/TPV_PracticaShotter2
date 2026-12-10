@@ -46,6 +46,8 @@ bool Butterfly::update(float delta)
 
         if (rect.getTopLeftCorner().getY() > Game::WINDOW_HEIGHT)
             return false;
+
+        return true;
     }
 
     animationTimer += delta;
@@ -68,27 +70,25 @@ bool Butterfly::update(float delta)
         }
     }
 
-	//si la mariposa sale de los límites de la ventana, se invierte su velocidad en esa dirección
-    float randomSpeed = std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
 
     if (rect.getTopLeftCorner().getX() < 0)
     {
-        randomSpeedX = randomSpeed;
+        randomSpeedX = std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
         speed.setX(randomSpeedX);
     }
     if (rect.getTopLeftCorner().getX() > Game::WINDOW_WIDTH - BUTTERFLY_WIDTH)
     {
-        randomSpeedX = randomSpeed;
+        randomSpeedX = std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
         speed.setX(-randomSpeedX);
     }
     if (rect.getTopLeftCorner().getY() < 0)
     {
-        randomSpeedY = randomSpeed;
+        randomSpeedY = std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
         speed.setY(randomSpeedY);
     }
     if (rect.getTopLeftCorner().getY() > Game::WINDOW_HEIGHT - BUTTERFLY_HEIGHT)
     {
-        randomSpeedY = randomSpeed;
+        randomSpeedY = std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
         speed.setY(-randomSpeedY);
     }
 
