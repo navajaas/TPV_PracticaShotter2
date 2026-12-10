@@ -54,6 +54,7 @@ private:
 	std::vector<callback> _callbacks;
 
 	bool exit;
+	int score = 0;
 	Font* font = nullptr;
 public:
 	Game();
@@ -74,6 +75,11 @@ public:
 	void processCallbacks();
 
 	void quit() { exit = true; }
+
+	void addScore(int points) { score += points; }
+	void setScore(int points) { score = points; }
+	int getScore() const { return score; }
+	void resetScore() { score = 0; }
 };
 
 inline Texture*

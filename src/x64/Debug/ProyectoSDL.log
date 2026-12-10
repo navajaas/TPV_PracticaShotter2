@@ -1,2 +1,52 @@
-﻿  EndState.cpp
-  ProyectoSDL.vcxproj -> C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\bin\ProyectoSDLDebug.exe
+﻿  Arrow.cpp
+  Balloon.cpp
+  Bow.cpp
+  Butterfly.cpp
+  Button.cpp
+  EndState.cpp
+  EventHandler.cpp
+  fileDialog.cpp
+  Font.cpp
+  game.cpp
+  GameError.cpp
+  GameObject.cpp
+  GameState.cpp
+  gameStateMachine.cpp
+  InfoBar.cpp
+  Label.cpp
+  main.cpp
+  MainMenuState.cpp
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Font.cpp(11,40): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Font.cpp(39,25): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+  MobileObject.cpp
+  PauseState.cpp
+  PlayState.cpp
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Button.cpp(17,74): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Button.cpp(17,74): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Button.cpp(17,101): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Button.cpp(17,101): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Button.cpp(33,73): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Button.cpp(33,73): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Button.cpp(33,100): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Button.cpp(33,100): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Label.cpp(21,74): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Label.cpp(21,74): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Label.cpp(21,101): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Label.cpp(21,101): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\fileDialog.cpp(33,37): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\fileDialog.cpp(47,37): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\InfoBar.cpp(15,18): warning C4244: 'inicializando': conversión de 'Rectangle::scalar_t' a 'int'; posible pérdida de datos
+  rectangle.cpp
+  Reward.cpp
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\game.cpp(135,24): warning C4244: 'argumento': conversión de 'Uint64' a 'Uint32'; posible pérdida de datos
+  SceneObject.cpp
+  texture.cpp
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Butterfly.cpp(96,1): warning C4715: 'Butterfly::update': no todas las rutas de acceso de control devuelven un valor
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\PlayState.cpp(345,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\PlayState.cpp(348,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\PlayState.cpp(353,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\PlayState.cpp(354,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\PlayState.cpp(490,11): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\PlayState.cpp(493,16): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\src\Reward.cpp(7,26): warning C4244: 'inicializando': conversión de 'float' a 'const int'; posible pérdida de datos
+  ProyectoSDL.vcxproj -> C:\Users\blanc\Documents\GitHub\TPV_PracticaShotter\bin\ProyectoSDLDebug.exe
