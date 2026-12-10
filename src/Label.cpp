@@ -1,5 +1,5 @@
 #include "Label.h"
-#include "Texture.h"
+#include "texture.h"
 #include "game.h"
 
 Label::Label(GameState* state, Font* f, Point2D<float> pos, std::string t)
@@ -19,7 +19,6 @@ void Label::render() const {
 	if (font) {
 	
 		SDL_FRect rect{ position.getX(),position.getY(), texture->getFrameWidth(), texture->getFrameHeight() };
-
 		texture->render(rect);
 	}
 }

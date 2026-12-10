@@ -7,7 +7,6 @@
 
 class Font {
 	TTF_Font* font = nullptr;
-	Texture* genTex = nullptr;
 
 public:
 	Font() = default;

@@ -92,7 +92,9 @@ bool Butterfly::update(float delta)
         speed.setY(-randomSpeedY);
     }
 
-	MobileObject::update(delta);   
+	MobileObject::update(delta);  
+
+    return true;
 }
 
 bool Butterfly::hit(const Rectangle& other) {

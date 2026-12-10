@@ -12,9 +12,9 @@ class GameState;
 class Label : public GameObject
 {
 protected:
-	std::string text;
-	Point2D<float> position;
 	Font* font;
+	Point2D<float> position;
+	std::string text;
 	Texture* texture = nullptr;
 
 public:
@@ -22,9 +22,9 @@ public:
 	~Label();
 
 	virtual bool update(float delta) override { return true; }
-	virtual void render() const;
+	virtual void render() const override;
 	void changeText(std::string newText);
 };
 
-#endif LABEL_H
+#endif // LABEL_H
 

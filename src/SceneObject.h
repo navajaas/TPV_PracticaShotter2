@@ -17,10 +17,10 @@ private:
     std::list<SceneObject*>::iterator listIterator;
 
 protected:
+    PlayState* game;
     Rectangle rect;
     Texture* texture;
     Point2D<float> pos;
-    PlayState* game;
 
 public:
     SceneObject(PlayState* g, Rectangle r, Texture* tex);

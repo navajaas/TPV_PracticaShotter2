@@ -1,6 +1,6 @@
 #include "MainMenuState.h"
 #include "game.h"
-#include "Texture.h"
+#include "texture.h"
 #include "Button.h"
 #include "PlayState.h"
 #include"fileDialog.h"

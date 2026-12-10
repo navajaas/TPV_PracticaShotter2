@@ -3,3 +3,9 @@ Miembros del grupo (G01):
 - Isaac Serrano Martín
 - Blanca Navajas González
 
+Funcionalidades opcionales:
+
+- Hemos usado SDL_TTF para las etiquetas, botones y el texto de puntuación
+- Hemos arreglado correcciones de prácticas anteriores, sobre todo teniendo en cuenta que debemos
+respetar el polimorfismo y los principios de la POO (problemas con la práctica 2 y el intentar averiguar
+el tipo de un objeto, esto está solventado en su totalidad y cada objeto gestiona su propio comportamiento).

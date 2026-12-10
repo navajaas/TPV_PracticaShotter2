@@ -5,11 +5,6 @@
 
 class EndState : public GameState
 {
-private:
-	bool gameWon;
-	int currentLevel;
-	int score;
-
 public:
 	EndState(Game* game,bool won,int level,int points);
 	void render() const override;

@@ -1,14 +1,14 @@
 #include "PauseState.h"
 #include "MainMenuState.h"
 #include "game.h"
-#include "Texture.h"
+#include "texture.h"
 #include "Button.h"
 #include "PlayState.h"
 #include "fileDialog.h"
-#include <iostream>
+
 
 PauseState::PauseState(Game* game, PlayState* playState)
-	: GameState(game), playstate(playState)
+	: GameState(game)
 {
 	FileDialog* fileDialog = new FileDialog(this);
 	fileDialog->addFilter("Archivos de guardado", "txt");
