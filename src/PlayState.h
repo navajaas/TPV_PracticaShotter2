@@ -19,9 +19,13 @@ class PlayState : public GameState
 {
 
 private:
-	float spawnTimer = 0.0f; // Temporizador para el spawn de globos
-	float spawnInterval = 1.5; // Intervalo de tiempo entre spawns de
+	float spawnTimer = 0.0f;
+	bool balloonWasHit = false;
+	float spawnInterval = 1.5; 
+
+	//gestión de flechas
 	int _arrows;
+	int activeArrows = 0;
 
 	std::list<SceneObject*> sceneObjects;
 
@@ -40,20 +44,9 @@ private:
 	float balloonSpeed = 100.0f; 
 
 	bool gameWon = false;
-	int score = 0;
 	bool gameLost = false;
-	bool checkLevelProgress() const;
-	void changeLevel();
-
-	void handleEvent(const SDL_Event& event) override;
-
-	void spawnBalloon();
-	void spawnButterflyes(int cantidad);
-
-	bool hasActiveArrows() const;
-	
+	int score = 0;
 	bool pendingLevelUp = false;
-	bool balloonWasHit = false;
 
 public:
 	PlayState(Game*);
@@ -82,8 +75,21 @@ public:
 	
 	bool hasArrows() const { return _arrows > 0; }
 	void addExtraArrows(int count);
+	void onArrowRemoved();
 
 	void requestLevelUp() { pendingLevelUp = true; }
+
+private:
+	bool checkLevelProgress() const;
+	void changeLevel();
+
+	void handleEvent(const SDL_Event& event) override;
+
+	void spawnBalloon();
+	void spawnButterflyes(int cantidad);
+
+	bool hasActiveArrows() const;
+
 };
 
 #endif // PLAYSTATE_H

@@ -93,10 +93,18 @@ void PlayState::updateArrows() {
 	}
 
 }
+
 void PlayState::addExtraArrows(int count) {
 	_arrows += count;
+	activeArrows++;
 	infoBar->updateArrows(_arrows);
 }
+
+void PlayState::onArrowRemoved()
+{
+	activeArrows--;
+}
+
 bool PlayState::hasActiveArrows() const
 {
 	for (const SceneObject* obj : sceneObjects) {
@@ -119,7 +127,6 @@ void PlayState::changeLevel() {
 
 	if (!file.is_open()) {
 		gameWon = true;
-		std::cout << "¡Enhorabuena! Has superado todos los niveles.\n";
 		return;
 	}
 
@@ -316,6 +323,7 @@ void PlayState::loadGame(const std::string& filename)
 	game->setScore(savedScore);
 	gameWon = savedGameWon;
 	_arrows = savedArrows;
+	activeArrows = savedArrows;
 
 	r = newR;
 	g = newG;
@@ -495,6 +503,7 @@ void PlayState::loadMap(const std::string& filename)
 			"El nivel no especifica una cantidad valida de flechas");
 
 	_arrows = newArrows;
+	activeArrows = newArrows;
 	targetScore = newTargetScore;
 	spawnInterval = newSpawnInterval;
 	balloonPoints = newBalloonPoints;

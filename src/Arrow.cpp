@@ -32,6 +32,7 @@ bool Arrow::update(float delta) {
 
 	// Si sale de la pantalla, se elimina
 	if (rect.getTopLeftCorner().getX() + rect.getWidth() < 0) {
+		game->onArrowRemoved();
 		return false;
 	}
 

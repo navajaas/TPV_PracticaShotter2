@@ -6,8 +6,6 @@
 
 class PauseState : public GameState
 {
-private:
-	PlayState* playstate = nullptr; // Puntero al estado de juego activo
 public:
 	PauseState(Game* game, PlayState* playState);
 	void render() const override;
