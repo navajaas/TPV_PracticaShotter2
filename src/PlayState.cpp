@@ -23,8 +23,6 @@ constexpr float BUTTERFLY_HEIGHT = 44.0f;
 PlayState::PlayState(Game* game) : GameState(game)
 {
 	loadMap(std::string(LEVEL_ROOT) + "1.txt");
-	infoBar = new InfoBar(this, Rectangle({25,25}, 50, 20), _arrows, game->getTexture(Game::ARROW));
-	addGameObject(infoBar);
 }
 
 PlayState::~PlayState()
@@ -74,7 +72,7 @@ void PlayState::update(float delta)
 void PlayState::render() const
 {
 	SDL_SetRenderDrawColor(game->getRenderer(), r, g, b, 255);
-	
+	SDL_RenderClear(game->getRenderer());
 	GameState::render();
 }
 
@@ -89,6 +87,7 @@ void PlayState::onButterflyKilled() {
 void PlayState::updateArrows() {
 	if (_arrows > 0) {
 		_arrows--;
+		infoBar->updateArrows(_arrows);
 	}
 
 }
@@ -479,6 +478,8 @@ void PlayState::loadMap(const std::string& filename)
 	spawnInterval = newSpawnInterval;
 	balloonPoints = newBalloonPoints;
 	balloonSpeed = newBalloonSpeed;
+	infoBar = new InfoBar(this, Rectangle({ 25,25 }, 50, 20), _arrows, game->getTexture(Game::ARROW));
+	addGameObject(infoBar);
 }
 
 

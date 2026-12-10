@@ -122,7 +122,6 @@ bool Butterfly::hit(const Rectangle& other) {
         speed.setX(0);
         speed.setY(FALL_SPEED);
 		game->onButterflyKilled(); 
-		std::cout << "Butterfly hit by arrow!" << std::endl;
         return true;
     }
 
