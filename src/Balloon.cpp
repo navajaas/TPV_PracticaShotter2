@@ -28,7 +28,6 @@ bool Balloon::update(float delta) {
     MobileObject::update(delta);
 
     if (exploding) {
-        animationTimer += delta;
             explosionFrame++;
 
             if (explosionFrame >= EXPLOSION_FRAMES) {
@@ -52,7 +51,6 @@ bool Balloon::hit(const Rectangle& other)
     if (!exploding && rect.hasIntersection(other)) {
         exploding = true;
         explosionFrame = 0;
-        animationTimer = 0.0f;
         game->notifyBalloonHit();
 
         if(rand()%100 < REWARD_PROBABILITY)
@@ -84,5 +82,4 @@ void Balloon::load(std::istream& is, int line)
 		throw FileFormatError("saved.txt", line, "Error al leer Balloon");
 
     explosionFrame = 0;
-    animationTimer = 0.0f;
 }

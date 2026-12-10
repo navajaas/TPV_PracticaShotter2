@@ -18,6 +18,7 @@ private:
 	float randomSpeedX = 0;
 
 	int currentFrame = 0;
+	float animationTimer = 0.0f;
 	int frameDirection = 1;
 
 	bool hitByArrow = false;
