@@ -32,17 +32,29 @@ void Bow::handleEvents(const SDL_Event& event) {
 			velocity.setY(1.0f); // Mover hacia abajo
 			break;
 		case SDLK_SPACE:
-		case SDLK_RIGHT:
+			if (timeSinceLastShot <= 0.0f) {
+				if (!arrowArmad && game->hasArrows()) {
+					arrowArmad = true; // Preparar la flecha para disparar
+				}
+				else {
+					shootArrow();
+				}
+				timeSinceLastShot = SHOOT_CD;
+			}
+			break;
+
+		case SDLK_LEFT:
 			if (timeSinceLastShot <= 0.0f) {
 				if (!arrowArmad&& game->hasArrows()) {
 					arrowArmad = true; // Preparar la flecha para disparar
 				}
-				else {
-					shootArrow(); // Disparar la flecha
-				}
 				timeSinceLastShot = SHOOT_CD;
 			}
-			
+			break;
+		case SDLK_RIGHT:
+			if (arrowArmad && game->hasArrows()) {
+				shootArrow();
+			}
 			break;
 		}
 	}
