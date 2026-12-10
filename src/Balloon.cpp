@@ -53,7 +53,7 @@ bool Balloon::hit(const Rectangle& other)
         exploding = true;
         explosionFrame = 0;
         animationTimer = 0.0f;
-		game->addScore(points);
+
         if(rand()%100 < REWARD_PROBABILITY)
         {
  			Reward::Type rewardType = (rand() % 2 == 0) ? Reward::LEVEL_UP : Reward::EXTRA_ARROWS;

@@ -45,17 +45,7 @@ bool Reward::update(float delta) {
 	animationTimer += delta;
 	while (animationTimer >= FRAME_DURATION) {
 		animationTimer -= FRAME_DURATION;
-		currentFrame += frameDirection;
-
-		if (currentFrame >= REWARD_ANIMATION_COLUMNS) {
-
-			currentFrame = REWARD_ANIMATION_COLUMNS - 1;
-			frameDirection = -1;
-		}
-		else if (currentFrame < 0) {
-			currentFrame = 0;
-			frameDirection = 1;
-		}
+		currentFrame = (currentFrame + 1) % REWARD_ANIMATION_COLUMNS;
 	}
 	// Si sale de la pantalla, se elimina
 	if (rect.getTopLeftCorner().getY() > Game::WINDOW_HEIGHT) {

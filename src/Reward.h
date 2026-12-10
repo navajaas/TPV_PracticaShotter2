@@ -27,7 +27,6 @@ private:
 	Vector2D<float> velocity;
 	int currentFrame = 0;
 	float animationTimer = 0.0f;
-	int frameDirection = 1;
 	bool hitByArrow = false;
 	bool justSpawned = true;
 	Rectangle rectGlobo;
