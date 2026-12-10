@@ -25,6 +25,10 @@ PlayState::PlayState(Game* game) : GameState(game)
 {
 	loadMap(std::string(LEVEL_ROOT) + "1.txt");
 }
+PlayState::PlayState(Game* game, const std::string& saveFilename) : GameState(game)
+{
+	loadGame(saveFilename);
+}
 
 PlayState::~PlayState()
 {
@@ -115,7 +119,6 @@ void PlayState::changeLevel() {
 
 	if (!file.is_open()) {
 		gameWon = true;
-
 		std::cout << "¡Enhorabuena! Has superado todos los niveles.\n";
 		return;
 	}
@@ -148,8 +151,7 @@ void PlayState::addScore(int points, int numBallons)
 		score += points * numBallons;
 	}
 	pointsLabel->changeText("Points: " + std::to_string(score) + " / " + std::to_string(targetScore));
-	std::cout << "Puntuacion: " << score
-		<< " / " << targetScore << '\n';
+	//std::cout << "Puntuacion: " << score << " / " << targetScore << '\n';
 
 }
 
@@ -169,9 +171,8 @@ void PlayState::removeObject(std::list<SceneObject*>::iterator it)
 	sceneObjects.erase(it);
 }
 
-void PlayState::loadGame()
+void PlayState::loadGame(const std::string& filename)
 {
-	const std::string filename = "saved.txt";
 	std::ifstream file(filename);
 
 	if (!file.is_open())
@@ -296,14 +297,12 @@ void PlayState::loadGame()
 			"Hay datos adicionales al final del archivo");
 	}
 
-
 	for (SceneObject* obj : sceneObjects) {
 		delete obj;
 	}
-
 	sceneObjects.clear();
-	
-	for(auto it = loadedObjects.begin(); it != loadedObjects.end(); ++it) {
+
+	for (auto it = loadedObjects.begin(); it != loadedObjects.end(); ++it) {
 		sceneObjects.push_back(*it);
 	}
 
@@ -313,12 +312,17 @@ void PlayState::loadGame()
 }
 
 
-void PlayState::saveGame() const
+void PlayState::saveGame(const std::string& filename) const
 {
-	std::ofstream file("saved.txt");
+	std::string finalName = filename;
+	if (finalName.size() < 4 || (finalName.substr(finalName.size() - 4) != ".txt" &&
+		finalName.substr(finalName.size() - 4) != ".TXT")) {
+		finalName += ".txt";
+	}
+	std::ofstream file(finalName);
 
 	if (!file)
-		throw FileNotFoundError("saved.txt");
+		throw FileNotFoundError(finalName);
 
 	file << "GAME 1\n";
 

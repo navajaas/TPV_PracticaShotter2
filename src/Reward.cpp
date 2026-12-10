@@ -9,6 +9,8 @@ constexpr int FALL_SPEED = 50.0f;
 constexpr int REWARD_WIDTH = 64;
 constexpr float REWARD_HEIGHT = 44.0f;
 
+constexpr int ARROWS_REWARD_POINTS = 5;
+
 //frame 10 pils y 8 animacion frames
 
 Reward::Reward(PlayState* game, Rectangle rect, Texture* tex, Type type)
@@ -64,12 +66,10 @@ bool Reward::hit(const Rectangle& other)
 		if (type == LEVEL_UP)
 		{
 			game->requestLevelUp();
-			std::cout << "LEVEL UP!" << std::endl;
 		}
 		else if (type == EXTRA_ARROWS)
 		{
-			game->addExtraArrows(5);
-			std::cout << "EXTRA ARROWS!" << std::endl;
+			game->addExtraArrows(ARROWS_REWARD_POINTS);
 		}
 		return true;
 	}

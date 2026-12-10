@@ -52,12 +52,12 @@ private:
 
 	bool hasActiveArrows() const;
 	
-	void loadGame();
 	bool pendingLevelUp = false;
 	bool balloonWasHit = false;
 
 public:
 	PlayState(Game*);
+	PlayState(Game* game, const std::string& saveFilename);//constructor con carga de partida
 	~PlayState() override;
 
 	void update(float delta) override;
@@ -77,8 +77,9 @@ public:
 	void onButterflyKilled();
 	void notifyBalloonHit() { balloonWasHit = true; }
 
-	void saveGame() const;
-
+	void saveGame(const std::string& filename) const;
+	void loadGame(const std::string& filename);
+	
 	bool hasArrows() const { return _arrows > 0; }
 	void addExtraArrows(int count);
 

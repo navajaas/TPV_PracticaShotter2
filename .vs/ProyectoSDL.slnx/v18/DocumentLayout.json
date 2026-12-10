@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PlayState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\PlayState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PauseState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\PauseState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 203,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -22,6 +31,32 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayState.cpp",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PlayState.cpp",
+              "RelativeDocumentMoniker": "src\\PlayState.cpp",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PlayState.cpp",
+              "RelativeToolTip": "src\\PlayState.cpp",
+              "ViewState": "AgIAADYBAAAAAAAAAAAewDwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T19:24:41.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PauseState.cpp",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PauseState.cpp",
+              "RelativeDocumentMoniker": "src\\PauseState.cpp",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PauseState.cpp",
+              "RelativeToolTip": "src\\PauseState.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T19:23:23.873Z",
+              "EditorCaption": ""
             }
           ]
         }

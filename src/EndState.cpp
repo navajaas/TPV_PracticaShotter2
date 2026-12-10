@@ -5,7 +5,6 @@
 #include "Button.h"
 #include "Label.h"
 
-
 EndState::EndState(Game* game, bool won, int level, int points)
 	: GameState(game), gameWon(won), currentLevel(level), score(points)
 {
