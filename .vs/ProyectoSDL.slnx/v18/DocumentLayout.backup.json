@@ -3,32 +3,80 @@
   "WorkspaceRootPath": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Button.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Button.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Balloon.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Balloon.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\EndState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\EndState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Balloon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Balloon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\EndState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\EndState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Button.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Button.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PlayState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\PlayState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Reward.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Reward.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PlayState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\PlayState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Reward.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Reward.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Bow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Bow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Butterfly.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Butterfly.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Butterfly.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Butterfly.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Balloon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Balloon.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Balloon.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Balloon.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Bow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Bow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\SceneObject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\SceneObject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Font.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Font.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Arrow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Arrow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Bow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|solutionrelative:src\\Bow.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{54D9697F-F768-4D8F-A8D4-B48FCF35917B}|src\\ProyectoSDL.vcxproj|C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Arrow.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -53,12 +101,16 @@
       "VerticalTabListWidth": 150,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "DockedWidth": 203,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
               "$type": "Bookmark",
@@ -67,19 +119,123 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "EndState.h",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\EndState.h",
+              "RelativeDocumentMoniker": "src\\EndState.h",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\EndState.h",
+              "RelativeToolTip": "src\\EndState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-10T12:41:46.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EndState.cpp",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\EndState.cpp",
+              "RelativeDocumentMoniker": "src\\EndState.cpp",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\EndState.cpp",
+              "RelativeToolTip": "src\\EndState.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T12:30:20.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SceneObject.cpp",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\SceneObject.cpp",
+              "RelativeDocumentMoniker": "src\\SceneObject.cpp",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\SceneObject.cpp",
+              "RelativeToolTip": "src\\SceneObject.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-09T12:11:32.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Reward.cpp",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Reward.cpp",
+              "RelativeDocumentMoniker": "src\\Reward.cpp",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Reward.cpp",
+              "RelativeToolTip": "src\\Reward.cpp",
+              "ViewState": "AgIAADEAAAAAAAAAAABRwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-09T11:55:15.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Reward.h",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Reward.h",
+              "RelativeDocumentMoniker": "src\\Reward.h",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Reward.h",
+              "RelativeToolTip": "src\\Reward.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-08T19:53:32.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayState.cpp",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PlayState.cpp",
+              "RelativeDocumentMoniker": "src\\PlayState.cpp",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PlayState.cpp",
+              "RelativeToolTip": "src\\PlayState.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAlwC0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-08T20:04:37.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayState.h",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PlayState.h",
+              "RelativeDocumentMoniker": "src\\PlayState.h",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\PlayState.h",
+              "RelativeToolTip": "src\\PlayState.h",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwE4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-08T19:57:24.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "Balloon.cpp",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Balloon.cpp",
               "RelativeDocumentMoniker": "src\\Balloon.cpp",
               "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Balloon.cpp",
               "RelativeToolTip": "src\\Balloon.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAIBJwDkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-10-12T19:41:40.996Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 16,
+              "Title": "Font.h",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Font.h",
+              "RelativeDocumentMoniker": "src\\Font.h",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Font.h",
+              "RelativeToolTip": "src\\Font.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-08T16:43:10.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "rectangle.cpp",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\rectangle.cpp",
               "RelativeDocumentMoniker": "src\\rectangle.cpp",
@@ -92,7 +248,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 22,
               "Title": "vector2D.h",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\vector2D.h",
               "RelativeDocumentMoniker": "src\\vector2D.h",
@@ -105,59 +261,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 21,
               "Title": "rectangle.h",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\rectangle.h",
               "RelativeDocumentMoniker": "src\\rectangle.h",
               "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\rectangle.h",
               "RelativeToolTip": "src\\rectangle.h",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAEMAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAC0AAAAAAAAAAIBJwEMAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-10-12T18:24:40.67Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 14,
               "Title": "Bow.cpp",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Bow.cpp",
               "RelativeDocumentMoniker": "src\\Bow.cpp",
               "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Bow.cpp",
               "RelativeToolTip": "src\\Bow.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAMwFIAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-10-12T18:05:05.844Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 19,
               "Title": "Arrow.cpp",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Arrow.cpp",
               "RelativeDocumentMoniker": "src\\Arrow.cpp",
               "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Arrow.cpp",
               "RelativeToolTip": "src\\Arrow.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-10-12T17:44:45.909Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 9,
               "Title": "game.cpp",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\game.cpp",
               "RelativeDocumentMoniker": "src\\game.cpp",
               "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\game.cpp",
               "RelativeToolTip": "src\\game.cpp",
-              "ViewState": "AgIAAIEAAAAAAAAAAAAAAJUAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAIBJwDcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-10-08T11:04:18.332Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 18,
               "Title": "Bow.h",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Bow.h",
               "RelativeDocumentMoniker": "src\\Bow.h",
@@ -170,41 +326,99 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 17,
               "Title": "Arrow.h",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Arrow.h",
               "RelativeDocumentMoniker": "src\\Arrow.h",
               "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Arrow.h",
               "RelativeToolTip": "src\\Arrow.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-10-08T09:57:10.665Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 13,
               "Title": "Balloon.h",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Balloon.h",
               "RelativeDocumentMoniker": "src\\Balloon.h",
               "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Balloon.h",
               "RelativeToolTip": "src\\Balloon.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABNAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-10-08T09:56:50.12Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "game.h",
               "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\game.h",
               "RelativeDocumentMoniker": "src\\game.h",
               "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\game.h",
               "RelativeToolTip": "src\\game.h",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAADAAAABDAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAABRwDAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-10-08T09:52:27.444Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 197,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Button.h",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Button.h",
+              "RelativeDocumentMoniker": "src\\Button.h",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Button.h",
+              "RelativeToolTip": "src\\Button.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-10T12:50:47.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Button.cpp",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Button.cpp",
+              "RelativeDocumentMoniker": "src\\Button.cpp",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Button.cpp",
+              "RelativeToolTip": "src\\Button.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T12:37:16.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Butterfly.h",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Butterfly.h",
+              "RelativeDocumentMoniker": "src\\Butterfly.h",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Butterfly.h",
+              "RelativeToolTip": "src\\Butterfly.h",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwCMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-08T19:54:29.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Butterfly.cpp",
+              "DocumentMoniker": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Butterfly.cpp",
+              "RelativeDocumentMoniker": "src\\Butterfly.cpp",
+              "ToolTip": "C:\\Users\\blanc\\Documents\\GitHub\\TPV_PracticaShotter\\src\\Butterfly.cpp",
+              "RelativeToolTip": "src\\Butterfly.cpp",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAUwHsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-08T19:54:01.339Z",
               "EditorCaption": ""
             }
           ]
