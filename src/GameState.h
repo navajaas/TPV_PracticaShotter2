@@ -15,8 +15,6 @@ protected:
     std::list<GameObject*> gameObjects;
     std::list<EventHandler*> eventHandlers;
 
-    void clearGameObjects();
-
 public:
     GameState(Game* game) : game(game) {}
     virtual ~GameState();
@@ -44,6 +42,9 @@ public:
     Game* getGame() const {
         return game;
     }
+
+protected:
+    void clearGameObjects();
 };
 
 #endif // GAMESTATE_H

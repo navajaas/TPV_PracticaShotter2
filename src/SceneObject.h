@@ -13,14 +13,14 @@ class PlayState;
 
 class SceneObject : public GameObject
 {
+private:
+    std::list<SceneObject*>::iterator listIterator;
+
 protected:
     Rectangle rect;
     Texture* texture;
     Point2D<float> pos;
     PlayState* game;
-
-private:
-    std::list<SceneObject*>::iterator listIterator;
 
 public:
     SceneObject(PlayState* g, Rectangle r, Texture* tex);
@@ -34,7 +34,6 @@ public:
     PlayState* getState() const { return game; }
 
     void setListIterator(std::list<SceneObject*>::iterator it);
-
     void removeFromLists() override;
 };
 

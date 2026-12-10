@@ -8,11 +8,6 @@
 #include <SDL3_image/SDL_image.h>
 
 #include "texture.h"
-#include "Bow.h"
-#include "Balloon.h"
-#include "InfoBar.h"
-#include "SceneObject.h"
-#include "Butterfly.h"
 #include "GameError.h"
 #include "PlayState.h"
 #include "MainMenuState.h"

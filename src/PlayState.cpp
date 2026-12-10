@@ -66,8 +66,6 @@ void PlayState::update(float delta)
 	if (gameLost) {
 		game->replaceState(new EndState(game, false, currentLevel, score));
 	}
-
-	game->processCallbacks();
 }
 
 void PlayState::render() const
@@ -80,7 +78,6 @@ void PlayState::render() const
 void PlayState::onButterflyKilled() {
 	aliveButterflies--;
 	if (aliveButterflies <= 0) {
-		std::cout << "¡Has matado a todas las mariposas!\n";
 		gameLost = true;
 	}
 }

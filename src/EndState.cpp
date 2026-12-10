@@ -36,5 +36,4 @@ void EndState::render() const
 {
 	game->getTexture(Game::MAINMENU_BACKGROUND)->render();
 	GameState::render();
-
 }

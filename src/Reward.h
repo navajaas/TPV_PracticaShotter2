@@ -10,17 +10,10 @@ class PlayState;
 class Reward: public SceneObject
 {
 public:
-	enum Type{
+	enum Type {
 		LEVEL_UP,
 		EXTRA_ARROWS
 	};
-	Reward(PlayState* game, Rectangle rect, Texture* tex, Type type);
-	
-	void render() const override;
-	bool update(float) override;
-
-	bool hit(const Rectangle&) override;
-	std::string getType() const override { return "REWARD"; }
 
 private:
 	Type type;
@@ -31,6 +24,14 @@ private:
 	bool justSpawned = true;
 	Rectangle rectGlobo;
 
+public:
+	Reward(PlayState* game, Rectangle rect, Texture* tex, Type type);
+	
+	void render() const override;
+	bool update(float) override;
+
+	bool hit(const Rectangle&) override;
+	std::string getType() const override { return "REWARD"; }
 };
 
 #endif // REWARD_H

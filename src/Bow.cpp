@@ -42,7 +42,6 @@ void Bow::handleEvents(const SDL_Event& event) {
 				timeSinceLastShot = SHOOT_CD;
 			}
 			break;
-
 		case SDLK_LEFT:
 			if (timeSinceLastShot <= 0.0f) {
 				if (!arrowArmad&& game->hasArrows()) {
@@ -70,9 +69,11 @@ void Bow::handleEvents(const SDL_Event& event) {
 }
 
 bool Bow::update(float delta) {
+
 	if (timeSinceLastShot > 0.0f) {
 		timeSinceLastShot -= delta;
 	}
+
 	if (velocity.getY() != 0.0f) {
 		float nextY = rect.getTopLeftCorner().getY() + velocity.getY() * BOW_SPEED * delta;
 
@@ -126,14 +127,6 @@ void Bow::load(std::istream& is, int line)
 		);
 	}
 
-	if (timeSinceLastShot < 0)
-	{
-		throw FileFormatError(
-			"saved.txt", line,
-			"Tiempo de espera entre disparos negativo en Bow"
-		);
-	}
-
 	velocity = Vector2D<>(velocityX, velocityY);
 	arrow = nullptr;
 }
@@ -141,6 +134,5 @@ void Bow::load(std::istream& is, int line)
 void Bow::removeFromLists()
 {
 	SceneObject::removeFromLists();
-
 	game->removeEventHandler(this);
 }

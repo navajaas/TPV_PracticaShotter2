@@ -10,6 +10,13 @@ class PlayState;
 
 class Balloon : public MobileObject
 {
+private:
+	int color;
+	int points;
+
+	bool exploding = false;
+	int explosionFrame = 0;
+
 public:
 	Balloon(PlayState*,Rectangle, Texture*, Vector2D<float>, int);
 	
@@ -25,13 +32,5 @@ public:
 
 	std::string getType() const override { return "BALLOON"; }
 
-private:
-	int color;
-	bool exploding = false;
-
-	int explosionFrame = 0;
-	float animationTimer = 0.0f;
-
-	int points;
 };
 #endif // BALLOON_H

@@ -11,6 +11,10 @@ class PlayState;
 
 class Arrow : public MobileObject
 {
+private:
+	Rectangle rectColision;
+	int balloonHitCount = 0; // Contador de globos alcanzados por la flecha
+
 public:
 	Arrow(PlayState* game, Rectangle rect, Texture* textura);
 	
@@ -19,9 +23,6 @@ public:
 	bool hit(const Rectangle&) override { return false; }
 	std::string getType() const override { return "ARROW"; }
 
-private:
-	Rectangle rectColision;
-	int balloonHitCount = 0; // Contador de globos alcanzados por la flecha
 };
 #endif // ARROW_H
 

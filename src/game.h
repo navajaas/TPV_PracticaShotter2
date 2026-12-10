@@ -23,10 +23,6 @@ class Game : public GameStateMachine
 {
 	using callback = std::function<void()>;
 public:
-	// Número de actualizaciones por segundo
-	static constexpr int FRAME_RATE = 30;
-	// Periodo entre actualizaciones en milisegundos
-	static constexpr int FRAME_PERIOD = 1000 / FRAME_RATE;
 	// Tamaño real de la ventana
 	static constexpr int WINDOW_WIDTH = 800;
 	static constexpr int WINDOW_HEIGHT = 600;
@@ -55,31 +51,27 @@ private:
 	SDL_Window* window;
 	SDL_Renderer* renderer;
 	std::array<Texture*, NUM_TEXTURES> textures;
-
-	bool exit;
 	std::vector<callback> _callbacks;
 
+	bool exit;
 	Font* font = nullptr;
-
-
 public:
 	Game();
 	~Game();
 
 	// Obtiene una textura por su nombre
 	Texture* getTexture(TextureName name) const;
+	SDL_Window* getWindow() const;
+	SDL_Renderer* getRenderer();
+	Font* getFont() const;
 
 	// Ejecuta el bucle principal del juego
 	void run();
 	void render() const override;
-
 	void handleEvents();
+
 	void addCallback(callback callback);
 	void processCallbacks();
-
-	SDL_Window* getWindow() const;
-	SDL_Renderer* getRenderer();
-	Font* getFont() const;
 
 	void quit() { exit = true; }
 };

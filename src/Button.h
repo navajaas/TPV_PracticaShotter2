@@ -17,9 +17,11 @@ private:
 
 public:
 	Button(GameState* state, Font* font, Point2D<float> position, std::string t);
+
 	bool update(float delta) override { return true; }
 	void render() const override;
 	void handleEvents(const SDL_Event& event) override;
+
 	void connect(Button::Callback&& cb);
 };
 

@@ -12,6 +12,16 @@ class PlayState;
 
 class Butterfly: public MobileObject
 {
+private:
+	std::mt19937_64 randomGenerator{ std::random_device{}() };
+	float randomSpeedY = 0;
+	float randomSpeedX = 0;
+
+	int currentFrame = 0;
+	int frameDirection = 1;
+
+	bool hitByArrow = false;
+
 public:
 	Butterfly(PlayState*, Rectangle, Texture*, Vector2D<float>);
 
@@ -25,15 +35,6 @@ public:
 	std::string getType() const override { return "BUTTERFLY"; }
 
 private:
-	std::mt19937_64 randomGenerator{ std::random_device{}() };
-	float randomSpeedY = 0;
-	float randomSpeedX = 0;
-
-	int currentFrame = 0;
-	float animationTimer = 0.0f;
-	int frameDirection = 1;
-
-	bool hitByArrow = false;
 
 	int getDirectionRow() const;
 };

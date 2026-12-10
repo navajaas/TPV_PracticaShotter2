@@ -14,6 +14,14 @@ class Arrow;
 
 class Bow : public SceneObject, public EventHandler
 {
+private:
+	Vector2D<> velocity;
+
+	bool arrowArmad = false;
+	float timeSinceLastShot = 0.0f; // Tiempo transcurrido desde el último disparo
+	Arrow* arrow = nullptr; // Puntero a la flecha asociada al arco
+
+
 public:
 	Bow(PlayState* game, Rectangle rect, Texture* textura);
 	
@@ -29,14 +37,8 @@ public:
 	std::string getType() const override { return "BOW"; }
 
 	void removeFromLists() override;
-
+	
 private:
-	Vector2D<> velocity;
-
-	bool arrowArmad = false;
-	float timeSinceLastShot = 0.0f; // Tiempo transcurrido desde el último disparo
-	Arrow* arrow = nullptr; // Puntero a la flecha asociada al arco
-
 	void shootArrow();
 
 };

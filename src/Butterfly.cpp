@@ -17,7 +17,6 @@ constexpr float BUTTERFLY_HEIGHT = 44.0f;
 Butterfly::Butterfly(PlayState* game,Rectangle rect, Texture* tex, Vector2D<float> dirSpeed):
 	MobileObject(game, rect, tex, dirSpeed)
 {
-
 }
 
 void Butterfly::render() const
@@ -40,82 +39,65 @@ void Butterfly::render() const
 
 bool Butterfly::update(float delta)
 {
-
     // Si ha recibido un impacto, cae hacia abajo
     if (hitByArrow)
     {
         rect.move(Vector2D<>(speed * delta));
 
-        // Eliminar cuando salga por la parte inferior
         if (rect.getTopLeftCorner().getY() > Game::WINDOW_HEIGHT)
             return false;
-
-        return true;
     }
 
-        animationTimer += delta;
+    animationTimer += delta;
 
-        while (animationTimer >= BUTTERFLY_FRAME_DURATION)
+    while (animationTimer >= BUTTERFLY_FRAME_DURATION)
+    {
+        animationTimer -= BUTTERFLY_FRAME_DURATION;
+        currentFrame += frameDirection;
+
+		//gestión de la animación de ida y vuelta
+        if (currentFrame >= BUTTERFLY_ANIMATION_COLUMNS - 1)
         {
-            animationTimer -= BUTTERFLY_FRAME_DURATION;
-
-            currentFrame += frameDirection;
-
-            // Llegamos al último fotograma
-            if (currentFrame >= BUTTERFLY_ANIMATION_COLUMNS - 1)
-            {
-                currentFrame = BUTTERFLY_ANIMATION_COLUMNS - 1;
-                frameDirection = -1;
-            }
-            // Llegamos al primer fotograma
-            else if (currentFrame <= 0)
-            {
-                currentFrame = 0;
-                frameDirection = 1;
-            }
+            currentFrame = BUTTERFLY_ANIMATION_COLUMNS - 1;
+            frameDirection = -1;
         }
-
-        if (rect.getTopLeftCorner().getX() < 0)
+        else if (currentFrame <= 0)
         {
-            randomSpeedX =
-                std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
-
-            speed.setX(randomSpeedX);
+            currentFrame = 0;
+            frameDirection = 1;
         }
+    }
 
-        if (rect.getTopLeftCorner().getX() > Game::WINDOW_WIDTH - BUTTERFLY_WIDTH)
-        {
-            randomSpeedX =
-                std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
+	//si la mariposa sale de los límites de la ventana, se invierte su velocidad en esa dirección
+    float randomSpeed = std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
 
-            speed.setX(-randomSpeedX);
-        }
+    if (rect.getTopLeftCorner().getX() < 0)
+    {
+        randomSpeedX = randomSpeed;
+        speed.setX(randomSpeedX);
+    }
+    if (rect.getTopLeftCorner().getX() > Game::WINDOW_WIDTH - BUTTERFLY_WIDTH)
+    {
+        randomSpeedX = randomSpeed;
+        speed.setX(-randomSpeedX);
+    }
+    if (rect.getTopLeftCorner().getY() < 0)
+    {
+        randomSpeedY = randomSpeed;
+        speed.setY(randomSpeedY);
+    }
+    if (rect.getTopLeftCorner().getY() > Game::WINDOW_HEIGHT - BUTTERFLY_HEIGHT)
+    {
+        randomSpeedY = randomSpeed;
+        speed.setY(-randomSpeedY);
+    }
 
-        if (rect.getTopLeftCorner().getY() < 0)
-        {
-            randomSpeedY =
-                std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
-
-            speed.setY(randomSpeedY);
-        }
-
-        if (rect.getTopLeftCorner().getY() > Game::WINDOW_HEIGHT - BUTTERFLY_HEIGHT)
-        {
-            randomSpeedY =
-                std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
-
-            speed.setY(-randomSpeedY);
-        }
-
-        // Movimiento
-        rect.move(Vector2D<>(speed * delta));
-
-    return true;
-   
+	MobileObject::update(delta);   
 }
 
 bool Butterfly::hit(const Rectangle& other) {
 
+	//comportamiento de muerte de mariposa al ser alcanzada por una flecha, se detiene y cae hacia abajo
     if (!hitByArrow && rect.hasIntersection(other)) {
         game->addScore(-10);
         hitByArrow = true;

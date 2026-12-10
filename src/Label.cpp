@@ -14,8 +14,6 @@ Label::~Label()
 	delete texture;
 }
 
-
-
 void Label::render() const {
 
 	if (font) {
