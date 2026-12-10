@@ -65,15 +65,19 @@ public:
 	// Comprueba si hay algún objeto colocado en ese rectángulo
 	bool checkCollision(const Rectangle& rect);
 
+	void addObject(SceneObject* obj);
+	void removeObject(std::list<SceneObject*>::iterator it);
+
 	void loadMap(const std::string& file);
+	
 	void addScore(int points, int numBallons = 1);
-	void addObject(SceneObject* obj) { sceneObjects.push_back(obj); }
+
 	void updateArrows();
 	void onButterflyKilled();
 
 	void saveGame() const;
-	bool hasArrows() const { return _arrows > 0; }
 
+	bool hasArrows() const { return _arrows > 0; }
 	void addExtraArrows(int count) {
 		_arrows += count;
 	}

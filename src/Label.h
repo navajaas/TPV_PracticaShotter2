@@ -20,6 +20,7 @@ protected:
 public:
 	Label(GameState* state, Font* f, Point2D<float> pos, std::string t);
 	~Label();
+	virtual bool update(float delta) override { return true; }
 	virtual void render() const;
 };
 

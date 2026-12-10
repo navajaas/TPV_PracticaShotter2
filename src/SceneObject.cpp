@@ -39,3 +39,14 @@ void SceneObject::load(std::istream& is,int line)
     rect = Rectangle(Point2D<>(x, y), width, height);
     pos = Point2D<>(posX, posY);
 }
+
+void SceneObject::setListIterator(
+    std::list<SceneObject*>::iterator it)
+{
+    listIterator = it;
+}
+
+void SceneObject::removeFromLists()
+{
+    game->removeObject(listIterator);
+}

@@ -125,3 +125,10 @@ void Bow::load(std::istream& is, int line)
 	velocity = Vector2D<>(velocityX, velocityY);
 	arrow = nullptr;
 }
+
+void Bow::removeFromLists()
+{
+	SceneObject::removeFromLists();
+
+	game->removeEventHandler(this);
+}

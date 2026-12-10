@@ -19,7 +19,9 @@ Label::~Label()
 void Label::render() const {
 
 	if (font) {
-		texture->render();
-	}
+	
+		SDL_FRect rect{ position.getX(),position.getY(), texture->getFrameWidth(), texture->getFrameHeight() };
 
+		texture->render(rect);
+	}
 }

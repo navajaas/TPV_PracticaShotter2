@@ -12,6 +12,7 @@
 #include "InfoBar.h"	
 #include <fstream>
 #include <sstream>
+#include <iterator>
 
 constexpr const char* LEVEL_ROOT = "../assets/levels/";
 constexpr float BALLOON_SIZE = 60.0f;
@@ -28,11 +29,7 @@ PlayState::PlayState(Game* game) : GameState(game)
 
 PlayState::~PlayState()
 {
-	for (SceneObject* o : sceneObjects) {
-		delete o;
-	}
-	sceneObjects.clear();
-	//GameState::~GameState();
+	clearGameObjects();
 }
 
 void PlayState::update(float delta)
@@ -44,10 +41,12 @@ void PlayState::update(float delta)
 	if (checkLevelProgress()) {
 		changeLevel();
 	}
+
 	if (pendingLevelUp) {
 		pendingLevelUp = false;
 		changeLevel();
 	}
+
 	spawnTimer += delta;
 
 	if (spawnTimer >= spawnInterval)
@@ -56,45 +55,27 @@ void PlayState::update(float delta)
 		spawnTimer = 0.0f;
 	}
 
-	for (auto it = sceneObjects.begin(); it != sceneObjects.end(); )
-	{
-		SceneObject* obj = *it;
-
-		if (!obj->update(delta))
-		{
-			delete obj;
-			it = sceneObjects.erase(it);
-		}
-		else
-		{
-			++it;
-		}
-	}
-
 	if (_arrows <= 0 && !hasActiveArrows())
 	{
 		gameLost = true;
 	}
+
 	if (gameWon) {
-		game->replaceState(new EndState(game,true,currentLevel,score));
+		game->replaceState(new EndState(game, true, currentLevel, score));
 	}
+
 	if (gameLost) {
-		game->replaceState(new EndState(game, false,currentLevel,score));
+		game->replaceState(new EndState(game, false, currentLevel, score));
 	}
+
 	game->processCallbacks();
 }
 
 void PlayState::render() const
 {
-
 	SDL_SetRenderDrawColor(game->getRenderer(), r, g, b, 255);
 	
 	GameState::render();
-
-	for (SceneObject* o : sceneObjects) {
-		o->render();
-	}
-
 }
 
 void PlayState::onButterflyKilled() {
@@ -123,7 +104,7 @@ bool PlayState::hasActiveArrows() const
 }
 
 void PlayState::changeLevel() {
-	// El siguiente nivel debe tener un número consecutivo.
+
 	const int nextLevel = currentLevel + 1;
 
 	const std::string nextFile =
@@ -143,21 +124,10 @@ void PlayState::changeLevel() {
 
 	currentLevel = nextLevel;
 	score = 0;
-
-	clearEventHandlers();
-
-	for (SceneObject* o : sceneObjects) {
-		delete o;
-	}
-
-	sceneObjects.clear();
-
 	spawnTimer = 0.0f;
 
-	// Carga la configuración del nuevo nivel.
+	clearGameObjects();
 	loadMap(nextFile);
-
-	std::cout << "¡Nivel " << currentLevel << "!\n";
 }
 
 
@@ -170,6 +140,7 @@ void PlayState::addScore(int points, int numBallons)
 {
 	if (gameWon || gameLost)
 		return;
+
 	if (numBallons <= 1) {
 		score += points;
 
@@ -181,6 +152,22 @@ void PlayState::addScore(int points, int numBallons)
 	std::cout << "Puntuacion: " << score
 		<< " / " << targetScore << '\n';
 
+}
+
+void PlayState::addObject(SceneObject* obj)
+{
+	sceneObjects.push_back(obj);
+
+	auto it = std::prev(sceneObjects.end());
+
+	obj->setListIterator(it);
+
+	GameState::addGameObject(obj);
+}
+
+void PlayState::removeObject(std::list<SceneObject*>::iterator it)
+{
+	sceneObjects.erase(it);
 }
 
 void PlayState::loadGame()
@@ -399,16 +386,16 @@ void PlayState::loadMap(const std::string& filename)
 		throw FileNotFoundError(filename);
 
 	Point2D position(50.0f, 200.0f);
-
 	addObject(new Bow(this, Rectangle(position, BOW_SIZE, BOW_SIZE), game->getTexture(Game::BOW)));
 
-	// Valores por defecto para este nivel
+	// Valores por defecto para cualquier nivel
 	int newArrows = -1;
 	int newTargetScore = 10;
 	float newSpawnInterval = 1.5f;
 	int newBalloonPoints = 1;
 	float newBalloonSpeed = 100.0f;
 	aliveButterflies = 0;
+
 	std::string line;
 	int lineNumber = 0;
 
@@ -497,7 +484,6 @@ void PlayState::loadMap(const std::string& filename)
 
 void PlayState::spawnBalloon()
 {
-
 	int minX = Game::WINDOW_WIDTH / 2;
 	int maxX = Game::WINDOW_WIDTH - BALLOON_SIZE;
 
@@ -513,8 +499,6 @@ void PlayState::spawnBalloon()
 		{ 0,-balloonSpeed*500 }, randomColorIndex);
 	addObject(b);
 	b->setPoints(balloonPoints);
-
-
 }
 
 void PlayState::handleEvent(const SDL_Event& event)

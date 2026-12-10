@@ -32,3 +32,9 @@ Texture* Font::generateTexture(SDL_Renderer* renderer, const std::string& text, 
 
 	return new Texture(renderer, texture, 1, 1);
 }
+
+void Font::setFontSize(int size)
+{
+	if(font)
+		TTF_SetFontSize(font, size);
+}

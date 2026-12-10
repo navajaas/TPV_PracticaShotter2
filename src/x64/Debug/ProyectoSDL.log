@@ -1,11 +1,2 @@
-﻿  PlayState.cpp
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\InfoBar.h(22,19): warning C4244: 'inicializando': conversión de 'Rectangle::scalar_t' a 'int'; posible pérdida de datos
-  (compilando archivo de origen "PlayState.cpp")
-  
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(359,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(362,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(367,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(368,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(502,11): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(505,16): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+﻿  EndState.cpp
   ProyectoSDL.vcxproj -> C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\bin\ProyectoSDLDebug.exe
