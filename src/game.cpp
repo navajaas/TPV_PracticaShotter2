@@ -83,7 +83,7 @@ Game::Game()
 			textures[i] = new Texture(renderer, (imgRoot + name).c_str(), nrows, ncols);
 		}
 
-		font = new Font(fntRoot + "Macondo-Regular.ttf", 24);
+		font = new Font(fntRoot + "Macondo-Regular.ttf", 50);
 	}
 	catch (...) {
 

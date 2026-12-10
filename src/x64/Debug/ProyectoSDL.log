@@ -1,38 +1,11 @@
-﻿  Arrow.cpp
-  Balloon.cpp
-  Bow.cpp
-  Butterfly.cpp
-  Button.cpp
-  EndState.cpp
-  Font.cpp
-  GameState.cpp
-  Label.cpp
-  MainMenuState.cpp
-  PauseState.cpp
-  PlayState.cpp
-  fileDialog.cpp
-  game.cpp
-  main.cpp
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Font.cpp(11,40): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(17,74): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(17,74): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(17,101): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(17,101): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(33,73): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(33,73): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(33,100): warning C4838: la conversión de 'int' en 'float' requiere una conversión de restricción
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\Button.cpp(33,100): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\fileDialog.cpp(33,37): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\fileDialog.cpp(47,37): warning C4267: 'argumento': conversión de 'size_t' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\InfoBar.h(19,19): warning C4244: 'inicializando': conversión de 'Rectangle::scalar_t' a 'int'; posible pérdida de datos
-  (compilando archivo de origen "game.cpp")
+﻿  PlayState.cpp
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\InfoBar.h(22,19): warning C4244: 'inicializando': conversión de 'Rectangle::scalar_t' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "PlayState.cpp")
   
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(352,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(355,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(360,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(361,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\game.cpp(139,24): warning C4244: 'argumento': conversión de 'Uint64' a 'Uint32'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(488,11): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(491,16): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(168,1): warning C4715: 'PlayState::checkLevelProgress': no todas las rutas de acceso de control devuelven un valor
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(359,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(362,12): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(367,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(368,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(502,11): warning C4244: 'inicializando': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\src\PlayState.cpp(505,16): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
   ProyectoSDL.vcxproj -> C:\Users\Isa\Documents\GitHub\TPV_PracticaShotter2\bin\ProyectoSDLDebug.exe

@@ -9,6 +9,7 @@
 #include "GameError.h"
 #include "PauseState.h"
 #include "EndState.h"
+#include "InfoBar.h"	
 #include <fstream>
 #include <sstream>
 
@@ -21,6 +22,8 @@ constexpr float BUTTERFLY_HEIGHT = 44.0f;
 PlayState::PlayState(Game* game) : GameState(game)
 {
 	loadMap(std::string(LEVEL_ROOT) + "1.txt");
+	infoBar = new InfoBar(this, Rectangle({25,25}, 50, 20), _arrows, game->getTexture(Game::ARROW));
+	addGameObject(infoBar);
 }
 
 PlayState::~PlayState()
@@ -35,6 +38,7 @@ PlayState::~PlayState()
 void PlayState::update(float delta)
 {
 	if (gameWon || gameLost) return;
+
 	GameState::update(delta);
 
 	if (checkLevelProgress()) {
@@ -66,11 +70,8 @@ void PlayState::update(float delta)
 			++it;
 		}
 	}
-	if (checkLevelProgress())
-	{
-		changeLevel();
-	}
-	else if (_arrows <= 0 && !hasActiveArrows())
+
+	if (_arrows <= 0 && !hasActiveArrows())
 	{
 		gameLost = true;
 	}
@@ -93,8 +94,6 @@ void PlayState::render() const
 	for (SceneObject* o : sceneObjects) {
 		o->render();
 	}
-
-	//infoBar->render();
 
 }
 
@@ -162,13 +161,9 @@ void PlayState::changeLevel() {
 }
 
 
-bool PlayState::checkLevelProgress()
+bool PlayState::checkLevelProgress() const
 {
-	if (score < targetScore)
-		return false;
-	else if (score >= targetScore) {
-		return true;
-	}
+	return score >= targetScore;
 }
 
 void PlayState::addScore(int points, int numBallons)
@@ -269,6 +264,14 @@ void PlayState::loadGame()
 					Rectangle(),
 					game->getTexture(Game::MARIPOSA),
 					Vector2D<float>()
+				);
+			}
+			else if (type == "ARROW")
+			{
+				obj = new Arrow(
+					this,
+					Rectangle(),
+					game->getTexture(Game::ARROW)
 				);
 			}
 			else
@@ -376,17 +379,15 @@ void PlayState::spawnButterflyes(int cantidad) {
 
 bool PlayState::checkCollision(const Rectangle& rect)
 {
-	bool hitBallon = false;
 	for (SceneObject* o : sceneObjects)
 	{
 		if (o->hit(rect)) {
-			if (o->getType() == "BALLOON") {
-				hitBallon = true;
-			}
+			return true;
 		}
 	}
 
-	return hitBallon;
+	return false;
+
 }
 
 
@@ -406,6 +407,7 @@ void PlayState::loadMap(const std::string& filename)
 	int newTargetScore = 10;
 	float newSpawnInterval = 1.5f;
 	int newBalloonPoints = 1;
+	float newBalloonSpeed = 100.0f;
 	aliveButterflies = 0;
 	std::string line;
 	int lineNumber = 0;
@@ -450,6 +452,13 @@ void PlayState::loadMap(const std::string& filename)
 			if (!(iss >> newBalloonPoints) || newBalloonPoints <= 0)
 				throw FileFormatError(filename, lineNumber,
 					"Error leyendo los puntos de cada globo");
+
+		}
+		else if (key == "balspeed")
+		{
+			if (!(iss >> newBalloonSpeed) || newBalloonSpeed <= 0)
+				throw FileFormatError(filename, lineNumber,
+					"Error leyendo la velocidad de los globos");
 		}
 		else if (key == "butterflies")
 		{
@@ -482,6 +491,7 @@ void PlayState::loadMap(const std::string& filename)
 	targetScore = newTargetScore;
 	spawnInterval = newSpawnInterval;
 	balloonPoints = newBalloonPoints;
+	balloonSpeed = newBalloonSpeed;
 }
 
 
@@ -498,10 +508,9 @@ void PlayState::spawnBalloon()
 	int numColors = game->getTexture(Game::BALLOON)->getNumRows();
 
 	int randomColorIndex = std::uniform_int_distribution<int>(0, numColors - 1)(randomGenerator);
-	float randomSpeedY = std::uniform_real_distribution<float>(50.0f, 150.0f)(randomGenerator);
 
 	Balloon* b = new Balloon(this, { { randomX, startY }, BALLOON_SIZE, BALLOON_SIZE }, game->getTexture(Game::BALLOON),
-		{ 0,-randomSpeedY }, randomColorIndex);
+		{ 0,-balloonSpeed*500 }, randomColorIndex);
 	addObject(b);
 	b->setPoints(balloonPoints);
 

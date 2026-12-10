@@ -1,8 +1,12 @@
-#pragma once
+#ifndef REWARD_H
+#define REWARD_H
+
 #include "SceneObject.h"
 #include "texture.h"
 #include "GameState.h"
+
 class PlayState;
+
 class Reward: public SceneObject
 {
 public:
@@ -30,5 +34,5 @@ private:
 
 };
 
-
+#endif // REWARD_H
 

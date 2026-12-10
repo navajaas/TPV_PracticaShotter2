@@ -1,3 +1,6 @@
+#ifndef INFOBAR_H
+#define INFOBAR_H
+
 #include "vector2D.h"
 #include "rectangle.h"
 #include "game.h"
@@ -13,7 +16,7 @@ public:
 
 	}
 
-	void render() const{
+	void render() const override{
 		if (textura) {
 			// Ancho del rectángulo base de cada flecha (como esta girada se usa la altura)
 			int arrowWidth = rect.getHeight();
@@ -33,16 +36,19 @@ public:
 		}
 		
 	}
+
 	void updateArrows(int arrows) {
 		arrowsLeft = arrows;
 	}
+
 	bool update(float delta) override {
 		return true;
 	}
+
 private:
 	Rectangle rect;
 	int arrowsLeft;
 	Texture* textura = nullptr;
 };
 
-
+#endif // INFOBAR_H

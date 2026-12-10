@@ -37,10 +37,11 @@ private:
 	int score = 0;
 	int targetScore = 10;  // Puntuación necesaria para pasar de nivel
 	int balloonPoints = 1;
+	float balloonSpeed = 100.0f; 
 
 	bool gameWon = false;
 	bool gameLost = false;
-	bool checkLevelProgress();
+	bool checkLevelProgress() const;
 	void changeLevel();
 
 	void handleEvent(const SDL_Event& event) override;
@@ -76,6 +77,7 @@ public:
 	void addExtraArrows(int count) {
 		_arrows += count;
 	}
+
 	void requestLevelUp() { pendingLevelUp = true; }
 };
 
