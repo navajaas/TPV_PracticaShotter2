@@ -6,6 +6,7 @@
 #include <random>
 #include <functional>
 #include "rectangle.h"
+#include "Label.h"
 #include <list>
 
 class Bow;
@@ -28,7 +29,7 @@ private:
 
 	// Elemento del juego
 	InfoBar* infoBar = nullptr;
-
+	Label* pointsLabel;
 	int r, g, b;
 	int aliveButterflies = 0;
 
@@ -53,7 +54,7 @@ private:
 	
 	void loadGame();
 	bool pendingLevelUp = false;
-
+	bool balloonWasHit = false;
 
 public:
 	PlayState(Game*);
@@ -74,6 +75,7 @@ public:
 
 	void updateArrows();
 	void onButterflyKilled();
+	void notifyBalloonHit() { balloonWasHit = true; }
 
 	void saveGame() const;
 

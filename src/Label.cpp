@@ -25,3 +25,9 @@ void Label::render() const {
 		texture->render(rect);
 	}
 }
+void Label::changeText(std::string newText) {
+	text = newText;
+	delete texture;
+	texture = font->generateTexture(game->getGame()->getRenderer(),
+		text, { 255, 255, 255, 255 });
+}

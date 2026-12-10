@@ -53,6 +53,7 @@ bool Balloon::hit(const Rectangle& other)
         exploding = true;
         explosionFrame = 0;
         animationTimer = 0.0f;
+        game->notifyBalloonHit();
 
         if(rand()%100 < REWARD_PROBABILITY)
         {

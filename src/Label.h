@@ -22,6 +22,7 @@ public:
 	~Label();
 	virtual bool update(float delta) override { return true; }
 	virtual void render() const;
+	void changeText(std::string newText);
 };
 
 #endif LABEL_H

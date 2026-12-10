@@ -19,6 +19,7 @@ constexpr float BALLOON_SIZE = 60.0f;
 constexpr float BOW_SIZE = 64.0f;
 constexpr float BUTTERFLY_WIDTH = 64.0f;
 constexpr float BUTTERFLY_HEIGHT = 44.0f;
+const Point2D<float> LEVEL_OFFSET(425, 20);
 
 PlayState::PlayState(Game* game) : GameState(game)
 {
@@ -142,12 +143,11 @@ void PlayState::addScore(int points, int numBallons)
 
 	if (numBallons <= 1) {
 		score += points;
-
 	}
 	else {
 		score += points * numBallons;
 	}
-
+	pointsLabel->changeText("Points: " + std::to_string(score) + " / " + std::to_string(targetScore));
 	std::cout << "Puntuacion: " << score
 		<< " / " << targetScore << '\n';
 
@@ -365,15 +365,14 @@ void PlayState::spawnButterflyes(int cantidad) {
 
 bool PlayState::checkCollision(const Rectangle& rect)
 {
+	balloonWasHit = false;
 	for (SceneObject* o : sceneObjects)
 	{
 		if (o->hit(rect)) {
-			return true;
+			return balloonWasHit; 
 		}
 	}
-
 	return false;
-
 }
 
 
@@ -479,7 +478,9 @@ void PlayState::loadMap(const std::string& filename)
 	balloonPoints = newBalloonPoints;
 	balloonSpeed = newBalloonSpeed;
 	infoBar = new InfoBar(this, Rectangle({ 25,25 }, 50, 20), _arrows, game->getTexture(Game::ARROW));
+	pointsLabel = new Label(this,game->getFont(), LEVEL_OFFSET, "Points: " + std::to_string(score) + " / " + std::to_string(targetScore));
 	addGameObject(infoBar);
+	addGameObject(pointsLabel);
 }
 
 
