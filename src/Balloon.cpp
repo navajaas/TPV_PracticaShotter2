@@ -7,7 +7,7 @@
 
 constexpr float FRAME_DURATION = 0.08f;
 constexpr int EXPLOSION_FRAMES = 6;
-constexpr int REWARD_PROBABILITY = 100;
+constexpr int REWARD_PROBABILITY = 30;
 
 Balloon::Balloon(PlayState* game, Rectangle rect, Texture* tex, Vector2D<float> speed, int color)
 	: MobileObject(game,rect,tex,speed), color(color)
