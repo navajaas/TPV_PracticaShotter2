@@ -114,9 +114,8 @@ bool PlayState::hasActiveArrows() const
 	}
 	return false;
 }
-
-void PlayState::changeLevel() {
-
+void PlayState::changeLevel()
+{
 	const int nextLevel = currentLevel + 1;
 
 	const std::string nextFile =
@@ -135,11 +134,14 @@ void PlayState::changeLevel() {
 	currentLevel = nextLevel;
 	score = 0;
 	spawnTimer = 0.0f;
+	pendingLevelUp = false;
 
 	clearGameObjects();
+
+	aliveButterflies = 0;
+
 	loadMap(nextFile);
 }
-
 
 bool PlayState::checkLevelProgress() const
 {
@@ -216,6 +218,18 @@ void PlayState::loadGame(const std::string& filename)
 	if (savedLevel < 1 || numObjects > 10000)
 		throw FileFormatError(filename, lineNumber,
 			"Datos de partida no validos");
+
+	currentLevel = savedLevel;
+
+	std::string levelFile =
+		std::string(LEVEL_ROOT) +
+		std::to_string(currentLevel) + ".txt";
+
+	loadMap(levelFile);
+
+	clearGameObjects();
+
+	aliveButterflies = 0;
 
 	std::vector<SceneObject*> loadedObjects;
 
@@ -318,7 +332,6 @@ void PlayState::loadGame(const std::string& filename)
 		addObject(*it);
 	}
 
-	currentLevel = savedLevel;
 	score = savedScore;
 	game->setScore(savedScore);
 	gameWon = savedGameWon;
