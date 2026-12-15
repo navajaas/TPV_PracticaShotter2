@@ -12,6 +12,7 @@ constexpr int REWARD_PROBABILITY = 30;
 Balloon::Balloon(PlayState* game, Rectangle rect, Texture* tex, Vector2D<float> speed, int color)
 	: MobileObject(game,rect,tex,speed), color(color)
 {
+	objType = "BALLOON";
 }
 
 void Balloon::render() const

@@ -58,7 +58,7 @@ void PlayState::update(float delta)
 		spawnTimer = 0.0f;
 	}
 
-	if (_arrows <= 0 && !hasActiveArrows())
+	if (_arrows <= 0 && activeArrows> 0)
 	{
 		gameLost = true;
 	}
@@ -105,15 +105,6 @@ void PlayState::onArrowRemoved()
 	activeArrows--;
 }
 
-bool PlayState::hasActiveArrows() const
-{
-	for (const SceneObject* obj : sceneObjects) {
-		if (obj->getType() == "ARROW") {
-			return true;
-		}
-	}
-	return false;
-}
 void PlayState::changeLevel()
 {
 	const int nextLevel = currentLevel + 1;
@@ -372,7 +363,6 @@ void PlayState::saveGame(const std::string& filename) const
 
 	for (SceneObject* obj : sceneObjects)
 	{
-		file << obj->getType() << ' ';
 		obj->save(file);
 		file << '\n';
 	}

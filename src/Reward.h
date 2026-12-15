@@ -31,7 +31,6 @@ public:
 	bool update(float) override;
 
 	bool hit(const Rectangle&) override;
-	std::string getType() const override { return "REWARD"; }
 };
 
 #endif // REWARD_H

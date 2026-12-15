@@ -6,7 +6,9 @@ constexpr float ARROW_SPEED = 300.0f;
 Arrow::Arrow(PlayState* game, Rectangle rect, Texture* textura)
 	: MobileObject(game, rect, textura, { ARROW_SPEED , 0 })
 {
+	objType = "ARROW";
 }
+
 void Arrow::render() const
 {
 	if (texture)

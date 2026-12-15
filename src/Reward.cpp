@@ -16,6 +16,7 @@ constexpr int ARROWS_REWARD_POINTS = 5;
 Reward::Reward(PlayState* game, Rectangle rect, Texture* tex, Type type)
 	: SceneObject(game, rect, tex), type(type)
 {
+	objType = "REWARD";
 	rectGlobo = rect;
 }
 

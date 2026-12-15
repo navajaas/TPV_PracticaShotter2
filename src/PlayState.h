@@ -88,8 +88,6 @@ private:
 	void spawnBalloon();
 	void spawnButterflyes(int cantidad);
 
-	bool hasActiveArrows() const;
-
 };
 
 #endif // PLAYSTATE_H

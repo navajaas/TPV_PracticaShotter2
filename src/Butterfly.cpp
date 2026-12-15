@@ -17,6 +17,11 @@ constexpr float BUTTERFLY_HEIGHT = 44.0f;
 Butterfly::Butterfly(PlayState* game,Rectangle rect, Texture* tex, Vector2D<float> dirSpeed):
 	MobileObject(game, rect, tex, dirSpeed)
 {
+    objType = "BUTTERFLY";
+    currentFrame = 0;
+    animationTimer = 0.0f;
+    frameDirection = 1;
+	hitByArrow = false;
 }
 
 void Butterfly::render() const

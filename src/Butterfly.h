@@ -33,7 +33,6 @@ public:
 
 	void save(std::ostream& os) const override;
 	void load(std::istream& is, int line) override;
-	std::string getType() const override { return "BUTTERFLY"; }
 
 private:
 
