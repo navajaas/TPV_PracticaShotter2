@@ -21,6 +21,7 @@ protected:
     Rectangle rect;
     Texture* texture;
     Point2D<float> pos;
+    std::string objType;
 
 public:
     SceneObject(PlayState* g, Rectangle r, Texture* tex);
@@ -29,7 +30,6 @@ public:
 
     virtual void save(std::ostream& os) const;
     virtual void load(std::istream& is, int line);
-    virtual std::string getType() const = 0;
 
     PlayState* getState() const { return game; }
 

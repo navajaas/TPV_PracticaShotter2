@@ -15,7 +15,8 @@ void SceneObject::save(std::ostream& os) const
 {
     Point2D<> corner = rect.getTopLeftCorner();
 
-    os << corner.getX() << ' '
+	os << objType << ' '
+        << corner.getX() << ' '
         << corner.getY() << ' '
         << rect.getWidth() << ' '
         << rect.getHeight() << ' '
